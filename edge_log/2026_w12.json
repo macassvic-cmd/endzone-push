@@ -6911,5 +6911,86 @@
 "ok": true
 }
 ]
+},
+"00-0037256|yds|rush|19.5": {
+"pid": "00-0037256",
+"bet": "Rachaad White Over 19.5 rush yds (alt)",
+"market": "yds_alt",
+"team": "WAS",
+"role": "Bench",
+"kind": "rush",
+"line": 19.5,
+"flagged": "20261128T2259Z",
+"best": 250,
+"book": "FanDuel",
+"med": 250,
+"mkt_p": 0.2803,
+"blend_p": 0.3576,
+"model_p": 0.4349,
+"ev": 0.2515,
+"ev_med": 0.2515,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"stake": 0.25,
+"ratio": 1.55,
+"bet_down_to": 194,
+"best_venue": {
+"venue": "FanDuel",
+"price": 250,
+"net": 250,
+"size_label": "",
+"captured": "2026-11-28T22:59:57.899816492Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "FanDuel",
+"net": 250,
+"ok": true
+},
+{
+"v": "DraftKings",
+"net": 225,
+"ok": true
+}
+]
+},
+"00-0040784|yds|rec|19.5": {
+"pid": "00-0040784",
+"bet": "Quinshon Judkins Over 19.5 rec yds (alt)",
+"market": "yds_alt",
+"team": "CLE",
+"role": "Starter",
+"kind": "rec",
+"line": 19.5,
+"flagged": "20261128T2259Z",
+"best": 281,
+"book": "DraftKings",
+"med": 281,
+"mkt_p": 0.2484,
+"blend_p": 0.3067,
+"model_p": 0.365,
+"ev": 0.1685,
+"ev_med": 0.1685,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"stake": 0.25,
+"ratio": 1.47,
+"bet_down_to": 243,
+"best_venue": {
+"venue": "DraftKings",
+"price": 281,
+"net": 281,
+"size_label": "",
+"captured": "2026-11-28T23:00:03.605244814Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "DraftKings",
+"net": 281,
+"ok": true
+}
+]
 }
 }
