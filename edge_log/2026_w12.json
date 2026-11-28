@@ -6777,5 +6777,139 @@
 "ok": true
 }
 ]
+},
+"00-0040563|yds|rec|24.5": {
+"pid": "00-0040563",
+"bet": "Efton Chism III Over 24.5 rec yds (alt)",
+"market": "yds_alt",
+"team": "NE",
+"role": "Bench",
+"kind": "rec",
+"line": 24.5,
+"flagged": "20261128T2250Z",
+"best": 250,
+"book": "FanDuel",
+"med": 250,
+"mkt_p": 0.2794,
+"blend_p": 0.3618,
+"model_p": 0.4442,
+"ev": 0.2664,
+"ev_med": 0.2664,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"stake": 0.25,
+"ratio": 1.59,
+"bet_down_to": 191,
+"best_venue": {
+"venue": "FanDuel",
+"price": 250,
+"net": 250,
+"size_label": "",
+"captured": "2026-11-28T22:50:53.925668519Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "FanDuel",
+"net": 250,
+"ok": true
+},
+{
+"v": "DraftKings",
+"net": 227,
+"ok": true
+}
+]
+},
+"00-0037256|any": {
+"pid": "00-0037256",
+"bet": "Rachaad White Anytime TD",
+"market": "any",
+"team": "WAS",
+"role": "Bench",
+"kind": null,
+"line": null,
+"flagged": "20261128T2250Z",
+"best": 450,
+"book": "DraftKings",
+"med": 450,
+"mkt_p": 0.1818,
+"blend_p": 0.2226,
+"model_p": 0.2634,
+"ev": 0.2244,
+"ev_med": 0.2244,
+"rule": null,
+"stake": 0.25,
+"ratio": 1.45,
+"bet_down_to": 372,
+"best_venue": {
+"venue": "DraftKings",
+"price": 450,
+"net": 450,
+"size_label": "",
+"captured": "2026-11-28T22:51:04.381419069Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "DraftKings",
+"net": 450,
+"ok": true
+},
+{
+"v": "Kalshi",
+"net": 450,
+"ok": true
+},
+{
+"v": "FanDuel",
+"net": 370,
+"ok": true
+}
+]
+},
+"00-0035261|yds|rush|52.5": {
+"pid": "00-0035261",
+"bet": "Tony Pollard Over 52.5 rush yds",
+"market": "yds",
+"team": "TEN",
+"role": "Starter",
+"kind": "rush",
+"line": 52.5,
+"flagged": "20261128T2250Z",
+"best": -109,
+"book": "DraftKings",
+"med": -111,
+"mkt_p": 0.4968,
+"blend_p": 0.5855,
+"model_p": 0.6743,
+"ev": 0.1227,
+"ev_med": 0.1131,
+"rule": "main line",
+"stake": 1.0,
+"ratio": 1.36,
+"bet_down_to": -126,
+"best_venue": {
+"venue": "DraftKings",
+"price": -109,
+"net": -109,
+"size_label": "",
+"captured": "2026-11-28T22:50:37.588815557Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "DraftKings",
+"net": -109,
+"ok": true
+},
+{
+"v": "FanDuel",
+"net": -113,
+"ok": true
+}
+]
 }
 }
