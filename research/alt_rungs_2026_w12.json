@@ -43719,5 +43719,41 @@
 "price"
 ],
 "flagged": "20261129T2252Z"
+},
+"00-0039491|rec|129.5": {
+"bet": "Jalen Coker Over 129.5 rec yds (alt)",
+"pid": "00-0039491",
+"market": "yds_alt",
+"kind": "rec",
+"line": 129.5,
+"team": "CAR",
+"model_p": 0.0362,
+"mkt_p": 0.0287,
+"blend_p": 0.0324,
+"best": 3200,
+"book": "DraftKings",
+"ev": 0.07,
+"med": 3200,
+"ev_med": 0.07,
+"nbooks": 2,
+"curve_rungs": 17,
+"games": 20,
+"w": 0.5,
+"role": "Starter",
+"kalshi": null,
+"kalshi_liquid": false,
+"alt": true,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"listed": [
+"DraftKings"
+],
+"listed_p": 0.0287,
+"captured": "2026-11-29T23:14:51.970905434Z",
+"kick_utc": "2026-12-01T01:15Z",
+"stake": 0.25,
+"reasons": [
+"price"
+],
+"flagged": "20261129T2315Z"
 }
 }
