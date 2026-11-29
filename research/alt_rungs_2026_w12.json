@@ -43683,5 +43683,41 @@
 "price"
 ],
 "flagged": "20261129T2104Z"
+},
+"00-0040729|rec|109.5": {
+"bet": "Jack Bech Over 109.5 rec yds (alt)",
+"pid": "00-0040729",
+"market": "yds_alt",
+"kind": "rec",
+"line": 109.5,
+"team": "LV",
+"model_p": 0.02,
+"mkt_p": 0.0344,
+"blend_p": 0.0272,
+"best": 3800,
+"book": "DraftKings",
+"ev": 0.0601,
+"med": 3800,
+"ev_med": 0.0601,
+"nbooks": 4,
+"curve_rungs": 19,
+"games": 17,
+"w": 0.5,
+"role": "Rotational",
+"kalshi": null,
+"kalshi_liquid": false,
+"alt": true,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"listed": [
+"DraftKings"
+],
+"listed_p": 0.0243,
+"captured": "2026-11-29T22:51:17Z",
+"kick_utc": "2026-11-30T01:20Z",
+"stake": 0.25,
+"reasons": [
+"price"
+],
+"flagged": "20261129T2252Z"
 }
 }

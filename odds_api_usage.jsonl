@@ -5122,3 +5122,9 @@
 {"ts": "2026-11-29T21:24:12Z", "tag": "nfl", "path": "/events/eaa993c3d62d6b5aeb6142cdd7862fd5/odds", "cost": 8, "used": 27958, "remaining": 72042, "pull_type": "loop", "region": "us"}
 {"ts": "2026-11-29T21:24:12Z", "tag": "nfl", "path": "/events/2cdaecba7c0bff9b58a48a82e6ee17a7/odds", "cost": 8, "used": 27966, "remaining": 72034, "pull_type": "loop", "region": "us"}
 {"ts": "2026-11-29T21:24:13Z", "tag": "nfl", "path": "/events/06e52a676b516186989e3b181a37c8a7/odds", "cost": 0, "used": 27966, "remaining": 72034, "pull_type": "loop", "region": "us"}
+{"ts": "2026-11-29T22:52:12Z", "tag": "nfl", "path": "/odds", "cost": 2, "used": 28047, "remaining": 71953, "pull_type": "scheduled", "region": "us"}
+{"ts": "2026-11-29T22:52:12Z", "tag": "nfl", "path": "/events/eaa993c3d62d6b5aeb6142cdd7862fd5/odds", "cost": 8, "used": 28055, "remaining": 71945, "pull_type": "scheduled", "region": "us"}
+{"ts": "2026-11-29T22:52:12Z", "tag": "nfl", "path": "/events/2cdaecba7c0bff9b58a48a82e6ee17a7/odds", "cost": 8, "used": 28063, "remaining": 71937, "pull_type": "scheduled", "region": "us"}
+{"ts": "2026-11-29T22:52:13Z", "tag": "nfl", "path": "/events/06e52a676b516186989e3b181a37c8a7/odds", "cost": 0, "used": 28063, "remaining": 71937, "pull_type": "scheduled", "region": "us"}
+{"ts": "2026-11-29T22:52:21Z", "tag": "nfl", "path": "/events/eaa993c3d62d6b5aeb6142cdd7862fd5/odds", "cost": 6, "used": 28069, "remaining": 71931, "pull_type": "scheduled", "region": "us_ex"}
+{"ts": "2026-11-29T22:52:21Z", "tag": "nfl", "path": "/events/2cdaecba7c0bff9b58a48a82e6ee17a7/odds", "cost": 6, "used": 28075, "remaining": 71925, "pull_type": "scheduled", "region": "us_ex"}
