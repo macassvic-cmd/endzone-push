@@ -4842,5 +4842,33 @@
 "ud_price": -112.0,
 "flagged": "20261128T2300Z",
 "kick_utc": "2026-11-29T18:00Z"
+},
+"00-0040563|Receiving Yards|13.5|higher": {
+"pid": "00-0040563",
+"name": "Efton Chism III",
+"team": "NE",
+"bet": "Efton Chism III Receiving Yards higher 13.5",
+"market": "yds",
+"kind": "rec",
+"stat": "Receiving Yards",
+"line": 13.5,
+"side": "higher",
+"blend": 0.5894,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.012,
+"3-pick": 0.0391,
+"5-pick flex": 0.0614
+},
+"margin": 0.0391,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -107.0,
+"flagged": "20261129T1914Z",
+"kick_utc": "2026-11-29T21:05Z"
 }
 }
