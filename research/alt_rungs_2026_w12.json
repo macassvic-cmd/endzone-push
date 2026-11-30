@@ -44127,5 +44127,78 @@
 "price"
 ],
 "flagged": "20261130T0244Z"
+},
+"00-0039150|rush|14.5": {
+"bet": "Bryce Young Over 14.5 rush yds (alt)",
+"pid": "00-0039150",
+"market": "yds_alt",
+"kind": "rush",
+"line": 14.5,
+"team": "CAR",
+"model_p": 0.2581,
+"mkt_p": 0.2102,
+"blend_p": 0.2342,
+"best": 383,
+"book": "DraftKings",
+"ev": 0.1311,
+"med": 383,
+"ev_med": 0.1311,
+"nbooks": 2,
+"curve_rungs": 8,
+"games": 22,
+"w": 0.5,
+"role": "Starter",
+"kalshi": null,
+"kalshi_liquid": false,
+"alt": true,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"listed": [
+"DraftKings",
+"FanDuel"
+],
+"listed_p": 0.196,
+"captured": "2026-11-30T16:49:10.670713679Z",
+"kick_utc": "2026-12-01T01:15Z",
+"stake": 0.25,
+"reasons": [
+"price"
+],
+"flagged": "20261130T1649Z"
+},
+"00-0040124|rec|159.5": {
+"bet": "Tetairoa McMillan Over 159.5 rec yds (alt)",
+"pid": "00-0040124",
+"market": "yds_alt",
+"kind": "rec",
+"line": 159.5,
+"team": "CAR",
+"model_p": 0.042,
+"mkt_p": 0.0243,
+"blend_p": 0.0332,
+"best": 3800,
+"book": "DraftKings",
+"ev": 0.2938,
+"med": 3800,
+"ev_med": 0.2938,
+"nbooks": 2,
+"curve_rungs": 21,
+"games": 27,
+"w": 0.5,
+"role": "Starter",
+"kalshi": null,
+"kalshi_liquid": false,
+"alt": true,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"listed": [
+"DraftKings"
+],
+"listed_p": 0.0243,
+"captured": "2026-11-30T16:49:10.670713679Z",
+"kick_utc": "2026-12-01T01:15Z",
+"stake": 0.25,
+"reasons": [
+"price"
+],
+"flagged": "20261130T1649Z"
 }
 }
