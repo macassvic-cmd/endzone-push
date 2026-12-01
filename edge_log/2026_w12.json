@@ -8132,5 +8132,88 @@
 "ok": true
 }
 ]
+},
+"00-0039050|any": {
+"pid": "00-0039050",
+"bet": "Payne Durham Anytime TD",
+"market": "any",
+"team": "TB",
+"role": "Bench",
+"kind": null,
+"line": null,
+"flagged": "20261201T0043Z",
+"best": 2800,
+"book": "DraftKings",
+"med": 2400,
+"mkt_p": 0.0343,
+"blend_p": 0.0448,
+"model_p": 0.05525,
+"ev": 0.2991,
+"ev_med": 0.1199,
+"rule": null,
+"stake": 0.25,
+"ratio": 1.61,
+"bet_down_to": 2244,
+"best_venue": {
+"venue": "DraftKings",
+"price": 2800,
+"net": 2800,
+"size_label": "",
+"captured": "2026-12-01T00:42:09Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "DraftKings",
+"net": 2800,
+"ok": true
+},
+{
+"v": "Fanatics",
+"net": 2800,
+"ok": true
+},
+{
+"v": "FanDuel",
+"net": 2700,
+"ok": true
+},
+{
+"v": "Polymarket",
+"net": 2346,
+"ok": true
+},
+{
+"v": "Caesars",
+"net": 2100,
+"ok": true
+},
+{
+"v": "BetMGM",
+"net": 1550,
+"ok": true
+},
+{
+"v": "BetRivers",
+"net": 1100,
+"ok": true
+},
+{
+"v": "Kalshi",
+"net": 3227,
+"ok": false
+},
+{
+"v": "Novig",
+"net": 3025,
+"ok": false
+},
+{
+"v": "ProphetX",
+"net": 2744,
+"ok": false
+}
+]
 }
 }

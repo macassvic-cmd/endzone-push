@@ -922,5 +922,27 @@
 "ev": 0.3089,
 "flagged": "20261129T2252Z",
 "kick_utc": "2026-12-01T01:15Z"
+},
+"00-0037614|yds_alt|rec|19.5": {
+"pid": "00-0037614",
+"bet": "John Metchie III Over 19.5 rec yds (alt)",
+"market": "yds_alt",
+"kind": "rec",
+"line": 19.5,
+"team": "CAR",
+"role": "Bench",
+"stake": 0.25,
+"book": "DraftKings",
+"best": 256,
+"bet_down_to": 229,
+"venue": "Novig",
+"venue_price": 270,
+"venue_net": 270,
+"cents": 14,
+"size_label": "size unknown, confirm in app",
+"fee_confirmed": false,
+"ev": 0.1394,
+"flagged": "20261201T0043Z",
+"kick_utc": "2026-12-01T01:15Z"
 }
 }
