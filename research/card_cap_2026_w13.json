@@ -957,5 +957,80 @@
 "over card cap (rank 34 of 34, cap 25; 2 slot(s) held by main-line yard edges under the yard floor of 10)"
 ],
 "flagged": "20261202T1307Z"
+},
+"00-0041523|yds_alt|rec|59.5": {
+"bet": "Caleb Douglas Over 59.5 rec yds (alt)",
+"pid": "00-0041523",
+"market": "yds_alt",
+"kind": "rec",
+"line": 59.5,
+"team": "MIA",
+"model_p": 0.3509,
+"mkt_p": 0.2751,
+"blend_p": 0.313,
+"best": 244,
+"book": "DraftKings",
+"ev": 0.0768,
+"med": 244,
+"ev_med": 0.0768,
+"nbooks": 2,
+"curve_rungs": 14,
+"games": 8,
+"w": 0.5,
+"role": "Starter",
+"kalshi": null,
+"kalshi_liquid": false,
+"alt": true,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"listed": [
+"DraftKings"
+],
+"listed_p": 0.2751,
+"captured": "2026-12-02T15:04:43.400735158Z",
+"kick_utc": "2026-12-06T21:05Z",
+"stake": 0.25,
+"group": "main",
+"routed": null,
+"ratio": 1.28,
+"bet_down_to": 236,
+"venues": [
+{
+"venue": "DraftKings",
+"kind": "sportsbook",
+"price": 244,
+"net": 244,
+"fee": "none (vig in the price)",
+"fee_confirmed": true,
+"size": null,
+"size_label": "",
+"captured": "2026-12-02T15:04:43.400735158Z",
+"liquid": true,
+"verified": true,
+"outlier": false,
+"regular": true,
+"eligible": true,
+"best": true
+}
+],
+"best_venue": {
+"venue": "DraftKings",
+"price": 244,
+"net": 244,
+"size_label": "",
+"captured": "2026-12-02T15:04:43.400735158Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"kick_min": 6120.9,
+"age_min": -0.6,
+"game_id": "2026_13_MIA_DEN",
+"window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
+"cap_rank": 26,
+"quota": null,
+"cap": "card",
+"reasons": [
+"over card cap (rank 26 of 33, cap 25; 1 slot(s) held by main-line yard edges under the yard floor of 10)"
+],
+"flagged": "20261202T1504Z"
 }
 }

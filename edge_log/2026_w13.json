@@ -2919,5 +2919,129 @@
 "ok": true
 }
 ]
+},
+"00-0036849|yds|rec|19.5": {
+"pid": "00-0036849",
+"bet": "Tutu Atwell Over 19.5 rec yds (alt)",
+"market": "yds_alt",
+"team": "LA",
+"role": "Bench",
+"kind": "rec",
+"line": 19.5,
+"flagged": "20261202T1504Z",
+"best": 249,
+"book": "DraftKings",
+"med": 249,
+"mkt_p": 0.28,
+"blend_p": 0.3076,
+"model_p": 0.3351,
+"ev": 0.0734,
+"ev_med": 0.0734,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"stake": 0.25,
+"ratio": 1.2,
+"bet_down_to": 242,
+"best_venue": {
+"venue": "DraftKings",
+"price": 249,
+"net": 249,
+"size_label": "",
+"captured": "2026-12-02T15:04:04.624382508Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "DraftKings",
+"net": 249,
+"ok": true
+},
+{
+"v": "FanDuel",
+"net": 225,
+"ok": true
+}
+]
+},
+"00-0040668|yds|rush|29.5": {
+"pid": "00-0040668",
+"bet": "Shedeur Sanders Over 29.5 rush yds (alt)",
+"market": "yds_alt",
+"team": "CLE",
+"role": "Starter",
+"kind": "rush",
+"line": 29.5,
+"flagged": "20261202T1504Z",
+"best": 204,
+"book": "DraftKings",
+"med": 204,
+"mkt_p": 0.3113,
+"blend_p": 0.3561,
+"model_p": 0.401,
+"ev": 0.0826,
+"ev_med": 0.0826,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"stake": 0.25,
+"ratio": 1.29,
+"bet_down_to": 195,
+"best_venue": {
+"venue": "DraftKings",
+"price": 204,
+"net": 204,
+"size_label": "",
+"captured": "2026-12-02T15:04:19.615294687Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "DraftKings",
+"net": 204,
+"ok": true
+}
+]
+},
+"00-0034383|yds|rec|39.5": {
+"pid": "00-0034383",
+"bet": "Dalton Schultz Over 39.5 rec yds (alt)",
+"market": "yds_alt",
+"team": "HOU",
+"role": "Starter",
+"kind": "rec",
+"line": 39.5,
+"flagged": "20261202T1504Z",
+"best": 290,
+"book": "FanDuel",
+"med": 290,
+"mkt_p": 0.2439,
+"blend_p": 0.2833,
+"model_p": 0.3226,
+"ev": 0.1048,
+"ev_med": 0.1048,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"stake": 0.25,
+"ratio": 1.32,
+"bet_down_to": 271,
+"best_venue": {
+"venue": "FanDuel",
+"price": 290,
+"net": 290,
+"size_label": "",
+"captured": "2026-12-02T15:05:07.80094058Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "FanDuel",
+"net": 290,
+"ok": true
+},
+{
+"v": "DraftKings",
+"net": 283,
+"ok": true
+}
+]
 }
 }

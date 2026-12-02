@@ -1342,5 +1342,33 @@
 "ud_price": -112.0,
 "flagged": "20261202T1309Z",
 "kick_utc": "2026-12-06T21:25Z"
+},
+"00-0040556|Rush Yards|18.5|higher": {
+"pid": "00-0040556",
+"name": "Corey Kiner",
+"team": "NE",
+"bet": "Corey Kiner Rush Yards higher 18.5",
+"market": "yds",
+"kind": "rush",
+"stat": "Rush Yards",
+"line": 18.5,
+"side": "higher",
+"blend": 0.6019,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.0245,
+"3-pick": 0.0516,
+"5-pick flex": 0.0739
+},
+"margin": 0.0516,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -115.0,
+"flagged": "20261202T1505Z",
+"kick_utc": "2026-12-06T21:25Z"
 }
 }
