@@ -1,0 +1,961 @@
+{
+"00-0040668|yds_alt|rush|29.5": {
+"bet": "Shedeur Sanders Over 29.5 rush yds (alt)",
+"pid": "00-0040668",
+"market": "yds_alt",
+"kind": "rush",
+"line": 29.5,
+"team": "CLE",
+"model_p": 0.401,
+"mkt_p": 0.3113,
+"blend_p": 0.3561,
+"best": 204,
+"book": "DraftKings",
+"ev": 0.0826,
+"med": 204,
+"ev_med": 0.0826,
+"nbooks": 1,
+"curve_rungs": 10,
+"games": 8,
+"w": 0.5,
+"role": "Starter",
+"kalshi": null,
+"kalshi_liquid": false,
+"alt": true,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"listed": [
+"DraftKings"
+],
+"listed_p": 0.3113,
+"captured": "2026-12-02T13:06:50.20628697Z",
+"kick_utc": "2026-12-06T18:00Z",
+"stake": 0.25,
+"group": "main",
+"routed": null,
+"ratio": 1.29,
+"bet_down_to": 195,
+"venues": [
+{
+"venue": "DraftKings",
+"kind": "sportsbook",
+"price": 204,
+"net": 204,
+"fee": "none (vig in the price)",
+"fee_confirmed": true,
+"size": null,
+"size_label": "",
+"captured": "2026-12-02T13:06:50.20628697Z",
+"liquid": true,
+"verified": true,
+"outlier": false,
+"regular": true,
+"eligible": true,
+"best": true
+}
+],
+"best_venue": {
+"venue": "DraftKings",
+"price": 204,
+"net": 204,
+"size_label": "",
+"captured": "2026-12-02T13:06:50.20628697Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"kick_min": 6052.4,
+"age_min": 0.7,
+"game_id": "2026_13_CIN_CLE",
+"window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
+"cap_rank": 26,
+"quota": null,
+"cap": "card",
+"reasons": [
+"over card cap (rank 26 of 34, cap 25; 2 slot(s) held by main-line yard edges under the yard floor of 10)"
+],
+"flagged": "20261202T1307Z"
+},
+"00-0039917|any|None|None": {
+"bet": "Michael Penix Jr. Anytime TD",
+"pid": "00-0039917",
+"market": "any",
+"team": "ATL",
+"model_p": 0.13716666666666666,
+"mkt_p": 0.0954,
+"blend_p": 0.1163,
+"best": 850,
+"book": "DraftKings",
+"ev": 0.1046,
+"med": 825,
+"ev_med": 0.0755,
+"nbooks": 2,
+"games": 14,
+"w": 0.5,
+"role": "Starter",
+"kalshi": 894,
+"kalshi_liquid": false,
+"captured": "2026-12-02T13:06:50.20628697Z",
+"stake": 1.0,
+"kick_utc": "2026-12-06T18:00Z",
+"group": "main",
+"routed": null,
+"ratio": 1.44,
+"bet_down_to": 803,
+"venues": [
+{
+"venue": "DraftKings",
+"kind": "sportsbook",
+"price": 850,
+"net": 850,
+"fee": "none (vig in the price)",
+"fee_confirmed": true,
+"size": null,
+"size_label": "",
+"captured": "2026-12-02T13:06:50.20628697Z",
+"liquid": true,
+"verified": true,
+"outlier": false,
+"regular": true,
+"eligible": true,
+"best": true
+},
+{
+"venue": "FanDuel",
+"kind": "sportsbook",
+"price": 800,
+"net": 800,
+"fee": "none (vig in the price)",
+"fee_confirmed": true,
+"size": null,
+"size_label": "",
+"captured": "2026-12-02T13:06:50.228103873Z",
+"liquid": true,
+"verified": true,
+"outlier": false,
+"regular": true,
+"eligible": true,
+"best": false
+},
+{
+"venue": "Kalshi",
+"kind": "prediction market",
+"price": 894,
+"net": 894,
+"fee": "taker 0.07\u00b7P\u00b7(1\u2212P) per contract",
+"fee_confirmed": true,
+"size": 42.6,
+"size_label": "$43 at the ask",
+"captured": "2026-12-02T13:08:58Z",
+"liquid": false,
+"verified": true,
+"outlier": false,
+"regular": false,
+"eligible": false,
+"best": false
+}
+],
+"best_venue": {
+"venue": "DraftKings",
+"price": 850,
+"net": 850,
+"size_label": "",
+"captured": "2026-12-02T13:06:50.20628697Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"ud": {
+"ud_stat": "Anytime TD",
+"line": 0.5,
+"breakeven": {
+"2-pick": {
+"higher": 0.2649
+},
+"3-pick": {
+"higher": 0.3274
+},
+"5-pick flex": {
+"higher": 0.3336
+}
+},
+"margins": {
+"higher": -0.2111
+},
+"higher": {
+"price": 631.0,
+"mult": 4.75
+},
+"lower": null,
+"blend_higher": 0.1163,
+"ref": "3-pick",
+"side": "higher",
+"margin": -0.2111,
+"flag": false
+},
+"kick_min": 6052.4,
+"age_min": 0.7,
+"game_id": "2026_13_DET_ATL",
+"window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
+"cap_rank": 27,
+"quota": null,
+"cap": "card",
+"reasons": [
+"over card cap (rank 27 of 34, cap 25; 2 slot(s) held by main-line yard edges under the yard floor of 10)"
+],
+"flagged": "20261202T1307Z"
+},
+"00-0033090|yds_alt|rec|39.5": {
+"bet": "Hunter Henry Over 39.5 rec yds (alt)",
+"pid": "00-0033090",
+"market": "yds_alt",
+"kind": "rec",
+"line": 39.5,
+"team": "NE",
+"model_p": 0.3537,
+"mkt_p": 0.2884,
+"blend_p": 0.321,
+"best": 235,
+"book": "FanDuel",
+"ev": 0.0755,
+"med": 235,
+"ev_med": 0.0755,
+"nbooks": 2,
+"curve_rungs": 13,
+"games": 28,
+"w": 0.5,
+"role": "Starter",
+"kalshi": null,
+"kalshi_liquid": false,
+"alt": true,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"listed": [
+"DraftKings",
+"FanDuel"
+],
+"listed_p": 0.2802,
+"captured": "2026-12-02T13:07:42.091927435Z",
+"kick_utc": "2026-12-06T21:25Z",
+"stake": 0.25,
+"group": "main",
+"routed": null,
+"ratio": 1.23,
+"bet_down_to": 228,
+"venues": [
+{
+"venue": "FanDuel",
+"kind": "sportsbook",
+"price": 235,
+"net": 235,
+"fee": "none (vig in the price)",
+"fee_confirmed": true,
+"size": null,
+"size_label": "",
+"captured": "2026-12-02T13:07:42.091927435Z",
+"liquid": true,
+"verified": true,
+"outlier": false,
+"regular": true,
+"eligible": true,
+"best": true
+},
+{
+"venue": "DraftKings",
+"kind": "sportsbook",
+"price": 219,
+"net": 219,
+"fee": "none (vig in the price)",
+"fee_confirmed": true,
+"size": null,
+"size_label": "",
+"captured": "2026-12-02T13:08:11.564399921Z",
+"liquid": true,
+"verified": true,
+"outlier": false,
+"regular": true,
+"eligible": true,
+"best": false
+}
+],
+"best_venue": {
+"venue": "FanDuel",
+"price": 235,
+"net": 235,
+"size_label": "",
+"captured": "2026-12-02T13:07:42.091927435Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"kick_min": 6257.4,
+"age_min": -0.1,
+"game_id": "2026_13_BUF_NE",
+"window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
+"cap_rank": 28,
+"quota": null,
+"cap": "card",
+"reasons": [
+"over card cap (rank 28 of 34, cap 25; 2 slot(s) held by main-line yard edges under the yard floor of 10)"
+],
+"flagged": "20261202T1307Z"
+},
+"00-0036264|any|None|None": {
+"bet": "Jordan Love Anytime TD",
+"pid": "00-0036264",
+"market": "any",
+"team": "GB",
+"model_p": 0.12671666666666667,
+"mkt_p": 0.0881,
+"blend_p": 0.1074,
+"best": 900,
+"book": "DraftKings",
+"ev": 0.0742,
+"med": 900,
+"ev_med": 0.0742,
+"nbooks": 2,
+"games": 21,
+"w": 0.5,
+"role": "Starter",
+"kalshi": 1144,
+"kalshi_liquid": false,
+"captured": "2026-12-02T13:06:50.20628697Z",
+"stake": 1.0,
+"kick_utc": "2026-12-06T18:00Z",
+"group": "main",
+"routed": null,
+"ratio": 1.44,
+"bet_down_to": 878,
+"venues": [
+{
+"venue": "DraftKings",
+"kind": "sportsbook",
+"price": 900,
+"net": 900,
+"fee": "none (vig in the price)",
+"fee_confirmed": true,
+"size": null,
+"size_label": "",
+"captured": "2026-12-02T13:06:50.20628697Z",
+"liquid": true,
+"verified": true,
+"outlier": false,
+"regular": true,
+"eligible": true,
+"best": true
+},
+{
+"venue": "FanDuel",
+"kind": "sportsbook",
+"price": 900,
+"net": 900,
+"fee": "none (vig in the price)",
+"fee_confirmed": true,
+"size": null,
+"size_label": "",
+"captured": "2026-12-02T13:06:50.228103873Z",
+"liquid": true,
+"verified": true,
+"outlier": false,
+"regular": true,
+"eligible": true,
+"best": false
+},
+{
+"venue": "Kalshi",
+"kind": "prediction market",
+"price": 1144,
+"net": 1144,
+"fee": "taker 0.07\u00b7P\u00b7(1\u2212P) per contract",
+"fee_confirmed": true,
+"size": 3.2,
+"size_label": "$3 at the ask",
+"captured": "2026-12-02T13:08:58Z",
+"liquid": false,
+"verified": true,
+"outlier": true,
+"regular": false,
+"eligible": false,
+"best": false
+}
+],
+"best_venue": {
+"venue": "DraftKings",
+"price": 900,
+"net": 900,
+"size_label": "",
+"captured": "2026-12-02T13:06:50.20628697Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"ud": {
+"ud_stat": "Anytime TD",
+"line": 0.5,
+"breakeven": {
+"2-pick": {
+"higher": 0.2931
+},
+"3-pick": {
+"higher": 0.3502
+},
+"5-pick flex": {
+"higher": 0.3545
+}
+},
+"margins": {
+"higher": -0.2428
+},
+"higher": {
+"price": 594.0,
+"mult": 3.88
+},
+"lower": null,
+"blend_higher": 0.1074,
+"ref": "3-pick",
+"side": "higher",
+"margin": -0.2428,
+"flag": false
+},
+"kick_min": 6052.4,
+"age_min": 0.7,
+"game_id": "2026_13_GB_NO",
+"window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
+"cap_rank": 29,
+"quota": null,
+"cap": "card",
+"reasons": [
+"over card cap (rank 29 of 34, cap 25; 2 slot(s) held by main-line yard edges under the yard floor of 10)"
+],
+"flagged": "20261202T1307Z"
+},
+"00-0039342|any|None|None": {
+"bet": "Xavier Legette Anytime TD",
+"pid": "00-0039342",
+"market": "any",
+"team": "CAR",
+"model_p": 0.03456666666666667,
+"mkt_p": 0.025,
+"blend_p": 0.0298,
+"best": 4000,
+"book": "DraftKings",
+"ev": 0.2213,
+"med": 3500,
+"ev_med": 0.0724,
+"nbooks": 2,
+"games": 17,
+"w": 0.5,
+"role": "Bench",
+"kalshi": null,
+"kalshi_liquid": false,
+"captured": "2026-12-02T13:08:29.671897467Z",
+"stake": 0.25,
+"kick_utc": "2026-12-06T21:25Z",
+"group": "bench",
+"routed": null,
+"ratio": 1.38,
+"bet_down_to": 3424,
+"venues": [
+{
+"venue": "DraftKings",
+"kind": "sportsbook",
+"price": 4000,
+"net": 4000,
+"fee": "none (vig in the price)",
+"fee_confirmed": true,
+"size": null,
+"size_label": "",
+"captured": "2026-12-02T13:08:29.671897467Z",
+"liquid": true,
+"verified": true,
+"outlier": false,
+"regular": true,
+"eligible": true,
+"best": true
+},
+{
+"venue": "FanDuel",
+"kind": "sportsbook",
+"price": 3000,
+"net": 3000,
+"fee": "none (vig in the price)",
+"fee_confirmed": true,
+"size": null,
+"size_label": "",
+"captured": "2026-12-02T13:07:42.091927435Z",
+"liquid": true,
+"verified": true,
+"outlier": false,
+"regular": true,
+"eligible": true,
+"best": false
+}
+],
+"best_venue": {
+"venue": "DraftKings",
+"price": 4000,
+"net": 4000,
+"size_label": "",
+"captured": "2026-12-02T13:08:29.671897467Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"ud": {
+"ud_stat": "Anytime TD",
+"line": 0.5,
+"breakeven": {
+"2-pick": {
+"higher": 0.1535
+},
+"3-pick": {
+"higher": 0.2276
+},
+"5-pick flex": {
+"higher": 0.2393
+}
+},
+"margins": {
+"higher": -0.1978
+},
+"higher": {
+"price": 1960.0,
+"mult": 14.14
+},
+"lower": null,
+"blend_higher": 0.0298,
+"ref": "3-pick",
+"side": "higher",
+"margin": -0.1978,
+"flag": false
+},
+"kick_min": 6257.4,
+"age_min": -0.9,
+"game_id": "2026_13_CAR_MIN",
+"window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
+"cap_rank": 30,
+"quota": null,
+"cap": "card",
+"reasons": [
+"over card cap (rank 30 of 34, cap 25; 2 slot(s) held by main-line yard edges under the yard floor of 10)"
+],
+"flagged": "20261202T1307Z"
+},
+"00-0029604|any|None|None": {
+"bet": "Kirk Cousins Anytime TD",
+"pid": "00-0029604",
+"market": "any",
+"team": "MIN",
+"model_p": 0.10021666666666666,
+"mkt_p": 0.0707,
+"blend_p": 0.0854,
+"best": 1200,
+"book": "DraftKings",
+"ev": 0.1106,
+"med": 1150,
+"ev_med": 0.0679,
+"nbooks": 2,
+"games": 13,
+"w": 0.5,
+"role": "Starter",
+"kalshi": 1322,
+"kalshi_liquid": false,
+"captured": "2026-12-02T13:08:29.671897467Z",
+"stake": 1.0,
+"kick_utc": "2026-12-06T21:25Z",
+"group": "main",
+"routed": null,
+"ratio": 1.42,
+"bet_down_to": 1130,
+"venues": [
+{
+"venue": "DraftKings",
+"kind": "sportsbook",
+"price": 1200,
+"net": 1200,
+"fee": "none (vig in the price)",
+"fee_confirmed": true,
+"size": null,
+"size_label": "",
+"captured": "2026-12-02T13:08:29.671897467Z",
+"liquid": true,
+"verified": true,
+"outlier": false,
+"regular": true,
+"eligible": true,
+"best": true
+},
+{
+"venue": "FanDuel",
+"kind": "sportsbook",
+"price": 1100,
+"net": 1100,
+"fee": "none (vig in the price)",
+"fee_confirmed": true,
+"size": null,
+"size_label": "",
+"captured": "2026-12-02T13:07:42.091927435Z",
+"liquid": true,
+"verified": true,
+"outlier": false,
+"regular": true,
+"eligible": true,
+"best": false
+},
+{
+"venue": "Kalshi",
+"kind": "prediction market",
+"price": 1322,
+"net": 1322,
+"fee": "taker 0.07\u00b7P\u00b7(1\u2212P) per contract",
+"fee_confirmed": true,
+"size": 6.79,
+"size_label": "$7 at the ask",
+"captured": "2026-12-02T13:08:58Z",
+"liquid": false,
+"verified": true,
+"outlier": false,
+"regular": false,
+"eligible": false,
+"best": false
+}
+],
+"best_venue": {
+"venue": "DraftKings",
+"price": 1200,
+"net": 1200,
+"size_label": "",
+"captured": "2026-12-02T13:08:29.671897467Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"ud": {
+"ud_stat": "Anytime TD",
+"line": 0.5,
+"breakeven": {
+"2-pick": {
+"higher": 0.2357
+},
+"3-pick": {
+"higher": 0.3029
+},
+"5-pick flex": {
+"higher": 0.3109
+}
+},
+"margins": {
+"higher": -0.2175
+},
+"higher": {
+"price": 785.0,
+"mult": 6.0
+},
+"lower": null,
+"blend_higher": 0.0854,
+"ref": "3-pick",
+"side": "higher",
+"margin": -0.2175,
+"flag": false
+},
+"kick_min": 6257.4,
+"age_min": -0.9,
+"game_id": "2026_13_CAR_MIN",
+"window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
+"cap_rank": 31,
+"quota": null,
+"cap": "card",
+"reasons": [
+"over card cap (rank 31 of 34, cap 25; 2 slot(s) held by main-line yard edges under the yard floor of 10)"
+],
+"flagged": "20261202T1307Z"
+},
+"00-0039923|yds_alt|rush|24.5": {
+"bet": "J.J. McCarthy Over 24.5 rush yds (alt)",
+"pid": "00-0039923",
+"market": "yds_alt",
+"kind": "rush",
+"line": 24.5,
+"team": "NYG",
+"model_p": 0.3416,
+"mkt_p": 0.272,
+"blend_p": 0.3068,
+"best": 248,
+"book": "DraftKings",
+"ev": 0.0676,
+"med": 248,
+"ev_med": 0.0676,
+"nbooks": 1,
+"curve_rungs": 8,
+"games": 16,
+"w": 0.5,
+"role": "Starter",
+"kalshi": null,
+"kalshi_liquid": false,
+"alt": true,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"listed": [
+"DraftKings"
+],
+"listed_p": 0.272,
+"captured": "2026-12-02T13:08:11.564399921Z",
+"kick_utc": "2026-12-06T18:00Z",
+"stake": 0.25,
+"group": "main",
+"routed": null,
+"ratio": 1.26,
+"bet_down_to": 243,
+"venues": [
+{
+"venue": "DraftKings",
+"kind": "sportsbook",
+"price": 248,
+"net": 248,
+"fee": "none (vig in the price)",
+"fee_confirmed": true,
+"size": null,
+"size_label": "",
+"captured": "2026-12-02T13:08:11.564399921Z",
+"liquid": true,
+"verified": true,
+"outlier": false,
+"regular": true,
+"eligible": true,
+"best": true
+}
+],
+"best_venue": {
+"venue": "DraftKings",
+"price": 248,
+"net": 248,
+"size_label": "",
+"captured": "2026-12-02T13:08:11.564399921Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"kick_min": 6052.4,
+"age_min": -0.6,
+"game_id": "2026_13_SF_NYG",
+"window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
+"cap_rank": 32,
+"quota": null,
+"cap": "card",
+"reasons": [
+"over card cap (rank 32 of 34, cap 25; 2 slot(s) held by main-line yard edges under the yard floor of 10)"
+],
+"flagged": "20261202T1307Z"
+},
+"00-0040584|yds_alt|rec|29.5": {
+"bet": "Gunnar Helm Over 29.5 rec yds (alt)",
+"pid": "00-0040584",
+"market": "yds_alt",
+"kind": "rec",
+"line": 29.5,
+"team": "TEN",
+"model_p": 0.3756,
+"mkt_p": 0.3328,
+"blend_p": 0.3542,
+"best": 198,
+"book": "FanDuel",
+"ev": 0.0556,
+"med": 198,
+"ev_med": 0.0556,
+"nbooks": 2,
+"curve_rungs": 13,
+"games": 26,
+"w": 0.5,
+"role": "Starter",
+"kalshi": null,
+"kalshi_liquid": false,
+"alt": true,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"listed": [
+"DraftKings",
+"FanDuel"
+],
+"listed_p": 0.315,
+"captured": "2026-12-02T13:06:50.228103873Z",
+"kick_utc": "2026-12-06T18:00Z",
+"stake": 0.25,
+"group": "main",
+"routed": null,
+"ratio": 1.13,
+"bet_down_to": 197,
+"venues": [
+{
+"venue": "FanDuel",
+"kind": "sportsbook",
+"price": 198,
+"net": 198,
+"fee": "none (vig in the price)",
+"fee_confirmed": true,
+"size": null,
+"size_label": "",
+"captured": "2026-12-02T13:06:50.228103873Z",
+"liquid": true,
+"verified": true,
+"outlier": false,
+"regular": true,
+"eligible": true,
+"best": true
+},
+{
+"venue": "DraftKings",
+"kind": "sportsbook",
+"price": 170,
+"net": 170,
+"fee": "none (vig in the price)",
+"fee_confirmed": true,
+"size": null,
+"size_label": "",
+"captured": "2026-12-02T13:06:50.20628697Z",
+"liquid": true,
+"verified": true,
+"outlier": false,
+"regular": true,
+"eligible": true,
+"best": false
+}
+],
+"best_venue": {
+"venue": "FanDuel",
+"price": 198,
+"net": 198,
+"size_label": "",
+"captured": "2026-12-02T13:06:50.228103873Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"kick_min": 6052.4,
+"age_min": 0.7,
+"game_id": "2026_13_WAS_TEN",
+"window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
+"cap_rank": 33,
+"quota": null,
+"cap": "card",
+"reasons": [
+"over card cap (rank 33 of 34, cap 25; 2 slot(s) held by main-line yard edges under the yard floor of 10)"
+],
+"flagged": "20261202T1307Z"
+},
+"00-0034348|any|None|None": {
+"bet": "Courtland Sutton Anytime TD",
+"pid": "00-0034348",
+"market": "any",
+"team": "DEN",
+"model_p": 0.30273333333333335,
+"mkt_p": 0.218,
+"blend_p": 0.2604,
+"best": 320,
+"book": "DraftKings",
+"ev": 0.0935,
+"med": 305,
+"ev_med": 0.0545,
+"nbooks": 2,
+"games": 28,
+"w": 0.5,
+"role": "Starter",
+"kalshi": 329,
+"kalshi_liquid": false,
+"captured": "2026-12-02T13:08:11.564399921Z",
+"stake": 1.0,
+"kick_utc": "2026-12-06T21:05Z",
+"group": "main",
+"routed": null,
+"ratio": 1.39,
+"bet_down_to": 304,
+"venues": [
+{
+"venue": "DraftKings",
+"kind": "sportsbook",
+"price": 320,
+"net": 320,
+"fee": "none (vig in the price)",
+"fee_confirmed": true,
+"size": null,
+"size_label": "",
+"captured": "2026-12-02T13:08:11.564399921Z",
+"liquid": true,
+"verified": true,
+"outlier": false,
+"regular": true,
+"eligible": true,
+"best": true
+},
+{
+"venue": "FanDuel",
+"kind": "sportsbook",
+"price": 290,
+"net": 290,
+"fee": "none (vig in the price)",
+"fee_confirmed": true,
+"size": null,
+"size_label": "",
+"captured": "2026-12-02T13:07:42.091927435Z",
+"liquid": true,
+"verified": true,
+"outlier": false,
+"regular": true,
+"eligible": true,
+"best": false
+},
+{
+"venue": "Kalshi",
+"kind": "prediction market",
+"price": 329,
+"net": 329,
+"fee": "taker 0.07\u00b7P\u00b7(1\u2212P) per contract",
+"fee_confirmed": true,
+"size": 6.44,
+"size_label": "$6 at the ask",
+"captured": "2026-12-02T13:08:58Z",
+"liquid": false,
+"verified": true,
+"outlier": false,
+"regular": false,
+"eligible": false,
+"best": false
+}
+],
+"best_venue": {
+"venue": "DraftKings",
+"price": 320,
+"net": 320,
+"size_label": "",
+"captured": "2026-12-02T13:08:11.564399921Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"ud": {
+"ud_stat": "Anytime TD",
+"line": 0.5,
+"breakeven": {
+"2-pick": {
+"higher": 0.4245
+},
+"3-pick": {
+"higher": 0.4483
+},
+"5-pick flex": {
+"higher": 0.4415
+}
+},
+"margins": {
+"higher": -0.1879
+},
+"higher": {
+"price": 235.0,
+"mult": 1.85
+},
+"lower": null,
+"blend_higher": 0.2604,
+"ref": "3-pick",
+"side": "higher",
+"margin": -0.1879,
+"flag": false
+},
+"kick_min": 6237.4,
+"age_min": -0.6,
+"game_id": "2026_13_MIA_DEN",
+"window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
+"cap_rank": 34,
+"quota": null,
+"cap": "card",
+"reasons": [
+"over card cap (rank 34 of 34, cap 25; 2 slot(s) held by main-line yard edges under the yard floor of 10)"
+],
+"flagged": "20261202T1307Z"
+}
+}
