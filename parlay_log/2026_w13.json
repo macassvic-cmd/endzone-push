@@ -1,0 +1,133 @@
+{
+"likely": {
+"flagged": "20261204T1016Z",
+"parlays": [
+{
+"mode": "likely",
+"legs": [
+{
+"pid": "00-0039139",
+"name": "Jahmyr Gibbs",
+"team": "DET",
+"game_id": "2026_13_DET_ATL",
+"prob": 0.362,
+"model_p": 0.362,
+"mkt_p": 0.3587,
+"price": 123,
+"book": "Kalshi",
+"dec": 2.23,
+"ev": -0.1927,
+"fair": 176
+},
+{
+"pid": "00-0033280",
+"name": "Christian McCaffrey",
+"team": "SF",
+"game_id": "2026_13_SF_NYG",
+"prob": 0.2131,
+"model_p": 0.2131,
+"mkt_p": 0.2273,
+"price": 252,
+"book": "Kalshi",
+"dec": 3.52,
+"ev": -0.2499,
+"fair": 369
+}
+],
+"n": 2,
+"prob": 0.07714,
+"fair": 1196,
+"offered": 685,
+"dec": 7.85,
+"ev": -0.3945,
+"stake": 0.0,
+"hits_every": 13,
+"paper": true
+},
+{
+"mode": "likely",
+"legs": [
+{
+"pid": "00-0039139",
+"name": "Jahmyr Gibbs",
+"team": "DET",
+"game_id": "2026_13_DET_ATL",
+"prob": 0.362,
+"model_p": 0.362,
+"mkt_p": 0.3587,
+"price": 123,
+"book": "Kalshi",
+"dec": 2.23,
+"ev": -0.1927,
+"fair": 176
+},
+{
+"pid": "00-0039361",
+"name": "Bucky Irving",
+"team": "TB",
+"game_id": "2026_13_LAC_TB",
+"prob": 0.1804,
+"model_p": 0.1804,
+"mkt_p": 0.2192,
+"price": 265,
+"book": "Kalshi",
+"dec": 3.65,
+"ev": -0.3415,
+"fair": 454
+}
+],
+"n": 2,
+"prob": 0.0653,
+"fair": 1431,
+"offered": 714,
+"dec": 8.14,
+"ev": -0.4685,
+"stake": 0.0,
+"hits_every": 15,
+"paper": true
+},
+{
+"mode": "likely",
+"legs": [
+{
+"pid": "00-0039139",
+"name": "Jahmyr Gibbs",
+"team": "DET",
+"game_id": "2026_13_DET_ATL",
+"prob": 0.362,
+"model_p": 0.362,
+"mkt_p": 0.3587,
+"price": 123,
+"book": "Kalshi",
+"dec": 2.23,
+"ev": -0.1927,
+"fair": 176
+},
+{
+"pid": "00-0037248",
+"name": "James Cook III",
+"team": "BUF",
+"game_id": "2026_13_BUF_NE",
+"prob": 0.1486,
+"model_p": 0.1486,
+"mkt_p": 0.1619,
+"price": 394,
+"book": "Kalshi",
+"dec": 4.94,
+"ev": -0.2659,
+"fair": 573
+}
+],
+"n": 2,
+"prob": 0.05379,
+"fair": 1759,
+"offered": 1002,
+"dec": 11.02,
+"ev": -0.4074,
+"stake": 0.0,
+"hits_every": 19,
+"paper": true
+}
+]
+}
+}

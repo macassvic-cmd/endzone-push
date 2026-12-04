@@ -3043,5 +3043,1090 @@
 "ok": true
 }
 ]
+},
+"00-0040534|any": {
+"pid": "00-0040534",
+"bet": "Ke'Shawn Williams Anytime TD",
+"market": "any",
+"team": "ARI",
+"role": "Bench",
+"kind": null,
+"line": null,
+"flagged": "20261204T1015Z",
+"best": 2200,
+"book": "FanDuel",
+"med": 2100,
+"mkt_p": 0.0379,
+"blend_p": 0.0885,
+"model_p": 0.1392,
+"ev": 1.0365,
+"ev_med": 0.9479,
+"rule": null,
+"stake": 0.25,
+"ratio": 3.67,
+"bet_down_to": 1087,
+"best_venue": {
+"venue": "FanDuel",
+"price": 2200,
+"net": 2200,
+"size_label": "",
+"captured": "2026-12-04T10:15:46.740954268Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "FanDuel",
+"net": 2200,
+"ok": true
+},
+{
+"v": "DraftKings",
+"net": 2000,
+"ok": true
+}
+]
+},
+"00-0041496|yds|rec|29.5": {
+"pid": "00-0041496",
+"bet": "Jonah Coleman Over 29.5 rec yds (alt)",
+"market": "yds_alt",
+"team": "DEN",
+"role": "Starter",
+"kind": "rec",
+"line": 29.5,
+"flagged": "20261204T1015Z",
+"best": 270,
+"book": "DraftKings",
+"med": 270,
+"mkt_p": 0.2659,
+"blend_p": 0.3695,
+"model_p": 0.4731,
+"ev": 0.3671,
+"ev_med": 0.3671,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"stake": 0.25,
+"ratio": 1.78,
+"bet_down_to": 185,
+"best_venue": {
+"venue": "DraftKings",
+"price": 270,
+"net": 270,
+"size_label": "",
+"captured": "2026-12-04T10:15:39.468878848Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "DraftKings",
+"net": 270,
+"ok": true
+},
+{
+"v": "FanDuel",
+"net": 240,
+"ok": true
+}
+]
+},
+"00-0041070|any": {
+"pid": "00-0041070",
+"bet": "Reggie Virgil Anytime TD",
+"market": "any",
+"team": "ARI",
+"role": "Bench",
+"kind": null,
+"line": null,
+"flagged": "20261204T1015Z",
+"best": 1900,
+"book": "DraftKings",
+"med": 1850,
+"mkt_p": 0.0426,
+"blend_p": 0.0683,
+"model_p": 0.09396666666666667,
+"ev": 0.3661,
+"ev_med": 0.332,
+"rule": null,
+"stake": 0.25,
+"ratio": 2.21,
+"bet_down_to": 1438,
+"best_venue": {
+"venue": "DraftKings",
+"price": 1900,
+"net": 1900,
+"size_label": "",
+"captured": "2026-12-04T10:15:46.741100994Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "DraftKings",
+"net": 1900,
+"ok": true
+},
+{
+"v": "FanDuel",
+"net": 1800,
+"ok": true
+}
+]
+},
+"00-0040556|yds|rush|19.5": {
+"pid": "00-0040556",
+"bet": "Corey Kiner Over 19.5 rush yds (alt)",
+"market": "yds_alt",
+"team": "NE",
+"role": "Bench",
+"kind": "rush",
+"line": 19.5,
+"flagged": "20261204T1015Z",
+"best": 147,
+"book": "DraftKings",
+"med": 147,
+"mkt_p": 0.3824,
+"blend_p": 0.5328,
+"model_p": 0.6831,
+"ev": 0.3159,
+"ev_med": 0.3159,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"stake": 0.25,
+"ratio": 1.79,
+"bet_down_to": -103,
+"best_venue": {
+"venue": "DraftKings",
+"price": 147,
+"net": 147,
+"size_label": "",
+"captured": "2026-12-04T10:15:46.741100994Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "DraftKings",
+"net": 147,
+"ok": true
+},
+{
+"v": "FanDuel",
+"net": 146,
+"ok": true
+}
+]
+},
+"00-0041529|yds|rec|24.5": {
+"pid": "00-0041529",
+"bet": "Kevin Coleman Jr. Over 24.5 rec yds (alt)",
+"market": "yds_alt",
+"team": "MIA",
+"role": "Bench",
+"kind": "rec",
+"line": 24.5,
+"flagged": "20261204T1015Z",
+"best": 292,
+"book": "DraftKings",
+"med": 292,
+"mkt_p": 0.2442,
+"blend_p": 0.335,
+"model_p": 0.4257,
+"ev": 0.313,
+"ev_med": 0.313,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"stake": 0.25,
+"ratio": 1.74,
+"bet_down_to": 214,
+"best_venue": {
+"venue": "DraftKings",
+"price": 292,
+"net": 292,
+"size_label": "",
+"captured": "2026-12-04T10:15:39.468878848Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "DraftKings",
+"net": 292,
+"ok": true
+},
+{
+"v": "FanDuel",
+"net": 280,
+"ok": true
+}
+]
+},
+"00-0041438|yds|rec|69.5": {
+"pid": "00-0041438",
+"bet": "Carnell Tate Over 69.5 rec yds (alt)",
+"market": "yds_alt",
+"team": "TEN",
+"role": "Starter",
+"kind": "rec",
+"line": 69.5,
+"flagged": "20261204T1015Z",
+"best": 204,
+"book": "DraftKings",
+"med": 204,
+"mkt_p": 0.3153,
+"blend_p": 0.4176,
+"model_p": 0.52,
+"ev": 0.2696,
+"ev_med": 0.2696,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"stake": 0.25,
+"ratio": 1.65,
+"bet_down_to": 152,
+"best_venue": {
+"venue": "DraftKings",
+"price": 204,
+"net": 204,
+"size_label": "",
+"captured": "2026-12-04T10:15:20.466159864Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "DraftKings",
+"net": 204,
+"ok": true
+},
+{
+"v": "FanDuel",
+"net": 194,
+"ok": true
+}
+]
+},
+"00-0041069|any": {
+"pid": "00-0041069",
+"bet": "Colbie Young Anytime TD",
+"market": "any",
+"team": "CIN",
+"role": "Bench",
+"kind": null,
+"line": null,
+"flagged": "20261204T1015Z",
+"best": 1000,
+"book": "FanDuel",
+"med": 950,
+"mkt_p": 0.0794,
+"blend_p": 0.1205,
+"model_p": 0.16156666666666666,
+"ev": 0.3253,
+"ev_med": 0.265,
+"rule": null,
+"stake": 0.25,
+"ratio": 2.03,
+"bet_down_to": 772,
+"best_venue": {
+"venue": "FanDuel",
+"price": 1000,
+"net": 1000,
+"size_label": "",
+"captured": "2026-12-04T10:15:11.668026464Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "FanDuel",
+"net": 1000,
+"ok": true
+},
+{
+"v": "DraftKings",
+"net": 900,
+"ok": true
+},
+{
+"v": "Kalshi",
+"net": 1005,
+"ok": false
+}
+]
+},
+"00-0037614|yds|rec|19.5": {
+"pid": "00-0037614",
+"bet": "John Metchie III Over 19.5 rec yds (alt)",
+"market": "yds_alt",
+"team": "CAR",
+"role": "Bench",
+"kind": "rec",
+"line": 19.5,
+"flagged": "20261204T1015Z",
+"best": 258,
+"book": "DraftKings",
+"med": 258,
+"mkt_p": 0.2644,
+"blend_p": 0.347,
+"model_p": 0.4296,
+"ev": 0.2423,
+"ev_med": 0.2423,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"stake": 0.25,
+"ratio": 1.62,
+"bet_down_to": 203,
+"best_venue": {
+"venue": "DraftKings",
+"price": 258,
+"net": 258,
+"size_label": "",
+"captured": "2026-12-04T10:15:52.653238899Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "DraftKings",
+"net": 258,
+"ok": true
+},
+{
+"v": "FanDuel",
+"net": 255,
+"ok": true
+}
+]
+},
+"00-0036555|yds|rush|89.5": {
+"pid": "00-0036555",
+"bet": "Chuba Hubbard Over 89.5 rush yds (alt)",
+"market": "yds_alt",
+"team": "CAR",
+"role": "Starter",
+"kind": "rush",
+"line": 89.5,
+"flagged": "20261204T1015Z",
+"best": 205,
+"book": "FanDuel",
+"med": 205,
+"mkt_p": 0.3106,
+"blend_p": 0.4047,
+"model_p": 0.4989,
+"ev": 0.2345,
+"ev_med": 0.2345,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"stake": 0.25,
+"ratio": 1.61,
+"bet_down_to": 160,
+"best_venue": {
+"venue": "FanDuel",
+"price": 205,
+"net": 205,
+"size_label": "",
+"captured": "2026-12-04T10:15:52.62379862Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "FanDuel",
+"net": 205,
+"ok": true
+},
+{
+"v": "DraftKings",
+"net": 202,
+"ok": true
+}
+]
+},
+"00-0038046|yds|rec|19.5": {
+"pid": "00-0038046",
+"bet": "Charlie Kolar Over 19.5 rec yds (alt)",
+"market": "yds_alt",
+"team": "LAC",
+"role": "Starter",
+"kind": "rec",
+"line": 19.5,
+"flagged": "20261204T1015Z",
+"best": 200,
+"book": "FanDuel",
+"med": 200,
+"mkt_p": 0.3385,
+"blend_p": 0.4025,
+"model_p": 0.4664,
+"ev": 0.2074,
+"ev_med": 0.2074,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"stake": 0.25,
+"ratio": 1.38,
+"bet_down_to": 161,
+"best_venue": {
+"venue": "FanDuel",
+"price": 200,
+"net": 200,
+"size_label": "",
+"captured": "2026-12-04T10:15:20.439051266Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "FanDuel",
+"net": 200,
+"ok": true
+},
+{
+"v": "DraftKings",
+"net": 160,
+"ok": true
+}
+]
+},
+"00-0031484|any": {
+"pid": "00-0031484",
+"bet": "Chris Manhertz Anytime TD",
+"market": "any",
+"team": "NYG",
+"role": "Bench",
+"kind": null,
+"line": null,
+"flagged": "20261204T1015Z",
+"best": 2500,
+"book": "FanDuel",
+"med": 2250,
+"mkt_p": 0.0358,
+"blend_p": 0.0509,
+"model_p": 0.06595,
+"ev": 0.323,
+"ev_med": 0.1958,
+"rule": null,
+"stake": 0.25,
+"ratio": 1.84,
+"bet_down_to": 1963,
+"best_venue": {
+"venue": "FanDuel",
+"price": 2500,
+"net": 2500,
+"size_label": "",
+"captured": "2026-12-04T10:16:02.302006564Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "FanDuel",
+"net": 2500,
+"ok": true
+},
+{
+"v": "DraftKings",
+"net": 2000,
+"ok": true
+}
+]
+},
+"00-0036613|yds|rec|59.5": {
+"pid": "00-0036613",
+"bet": "Jaylen Waddle Over 59.5 rec yds (alt)",
+"market": "yds_alt",
+"team": "DEN",
+"role": "Starter",
+"kind": "rec",
+"line": 59.5,
+"flagged": "20261204T1015Z",
+"best": 237,
+"book": "DraftKings",
+"med": 237,
+"mkt_p": 0.2871,
+"blend_p": 0.3546,
+"model_p": 0.4222,
+"ev": 0.1951,
+"ev_med": 0.1951,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"stake": 0.25,
+"ratio": 1.47,
+"bet_down_to": 197,
+"best_venue": {
+"venue": "DraftKings",
+"price": 237,
+"net": 237,
+"size_label": "",
+"captured": "2026-12-04T10:15:39.468878848Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "DraftKings",
+"net": 237,
+"ok": true
+},
+{
+"v": "FanDuel",
+"net": 220,
+"ok": true
+}
+]
+},
+"00-0033921|yds|rec|29.5": {
+"pid": "00-0033921",
+"bet": "Chris Godwin Jr. Over 29.5 rec yds (alt)",
+"market": "yds_alt",
+"team": "TB",
+"role": "Starter",
+"kind": "rec",
+"line": 29.5,
+"flagged": "20261204T1015Z",
+"best": 162,
+"book": "FanDuel",
+"med": 162,
+"mkt_p": 0.3692,
+"blend_p": 0.4549,
+"model_p": 0.5407,
+"ev": 0.1919,
+"ev_med": 0.1919,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"stake": 0.25,
+"ratio": 1.46,
+"bet_down_to": 131,
+"best_venue": {
+"venue": "FanDuel",
+"price": 162,
+"net": 162,
+"size_label": "",
+"captured": "2026-12-04T10:15:20.439051266Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "FanDuel",
+"net": 162,
+"ok": true
+},
+{
+"v": "DraftKings",
+"net": 149,
+"ok": true
+}
+]
+},
+"00-0041496|yds|rec|16.5": {
+"pid": "00-0041496",
+"bet": "Jonah Coleman Over 16.5 rec yds",
+"market": "yds",
+"team": "DEN",
+"role": "Starter",
+"kind": "rec",
+"line": 16.5,
+"flagged": "20261204T1015Z",
+"best": -111,
+"book": "DraftKings",
+"med": -112,
+"mkt_p": 0.4989,
+"blend_p": 0.5943,
+"model_p": 0.6896,
+"ev": 0.1297,
+"ev_med": 0.1249,
+"rule": "main line",
+"stake": 1.0,
+"ratio": 1.38,
+"bet_down_to": -130,
+"best_venue": {
+"venue": "DraftKings",
+"price": -111,
+"net": -111,
+"size_label": "",
+"captured": "2026-12-04T10:15:39.468878848Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "DraftKings",
+"net": -111,
+"ok": true
+},
+{
+"v": "FanDuel",
+"net": -114,
+"ok": true
+}
+]
+},
+"00-0036555|yds|rush|69.5": {
+"pid": "00-0036555",
+"bet": "Chuba Hubbard Over 69.5 rush yds",
+"market": "yds",
+"team": "CAR",
+"role": "Starter",
+"kind": "rush",
+"line": 69.5,
+"flagged": "20261204T1015Z",
+"best": -110,
+"book": "FanDuel",
+"med": -112,
+"mkt_p": 0.4979,
+"blend_p": 0.5887,
+"model_p": 0.6794,
+"ev": 0.1238,
+"ev_med": 0.1143,
+"rule": "main line",
+"stake": 1.0,
+"ratio": 1.36,
+"bet_down_to": -127,
+"best_venue": {
+"venue": "FanDuel",
+"price": -110,
+"net": -110,
+"size_label": "",
+"captured": "2026-12-04T10:15:52.62379862Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "FanDuel",
+"net": -110,
+"ok": true
+},
+{
+"v": "DraftKings",
+"net": -114,
+"ok": true
+}
+]
+},
+"00-0041438|yds|rec|51.5": {
+"pid": "00-0041438",
+"bet": "Carnell Tate Over 51.5 rec yds",
+"market": "yds",
+"team": "TEN",
+"role": "Starter",
+"kind": "rec",
+"line": 51.5,
+"flagged": "20261204T1015Z",
+"best": -110,
+"book": "DraftKings",
+"med": -112,
+"mkt_p": 0.4979,
+"blend_p": 0.5853,
+"model_p": 0.6726,
+"ev": 0.1173,
+"ev_med": 0.1078,
+"rule": "main line",
+"stake": 1.0,
+"ratio": 1.35,
+"bet_down_to": -125,
+"best_venue": {
+"venue": "DraftKings",
+"price": -110,
+"net": -110,
+"size_label": "",
+"captured": "2026-12-04T10:15:20.466159864Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "DraftKings",
+"net": -110,
+"ok": true
+},
+{
+"v": "FanDuel",
+"net": -114,
+"ok": true
+}
+]
+},
+"00-0033881|yds|rec|16.5": {
+"pid": "00-0033881",
+"bet": "Evan Engram Over 16.5 rec yds",
+"market": "yds",
+"team": "DEN",
+"role": "Starter",
+"kind": "rec",
+"line": 16.5,
+"flagged": "20261204T1015Z",
+"best": -114,
+"book": "FanDuel",
+"med": -115,
+"mkt_p": 0.5037,
+"blend_p": 0.5762,
+"model_p": 0.6487,
+"ev": 0.0816,
+"ev_med": 0.0772,
+"rule": "main line",
+"stake": 1.0,
+"ratio": 1.29,
+"bet_down_to": -121,
+"best_venue": {
+"venue": "FanDuel",
+"price": -114,
+"net": -114,
+"size_label": "",
+"captured": "2026-12-04T10:15:39.468116676Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "FanDuel",
+"net": -114,
+"ok": true
+},
+{
+"v": "DraftKings",
+"net": -116,
+"ok": true
+}
+]
+},
+"00-0041529|yds|rec|11.5": {
+"pid": "00-0041529",
+"bet": "Kevin Coleman Jr. Over 11.5 rec yds",
+"market": "yds",
+"team": "MIA",
+"role": "Bench",
+"kind": "rec",
+"line": 11.5,
+"flagged": "20261204T1015Z",
+"best": -114,
+"book": "FanDuel",
+"med": -114,
+"mkt_p": 0.5026,
+"blend_p": 0.5697,
+"model_p": 0.6368,
+"ev": 0.0695,
+"ev_med": 0.0695,
+"rule": "main line",
+"stake": 0.25,
+"ratio": 1.27,
+"bet_down_to": -118,
+"best_venue": {
+"venue": "FanDuel",
+"price": -114,
+"net": -114,
+"size_label": "",
+"captured": "2026-12-04T10:15:39.468116676Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "FanDuel",
+"net": -114,
+"ok": true
+},
+{
+"v": "DraftKings",
+"net": -115,
+"ok": true
+}
+]
+},
+"00-0036894|yds|rec|24.5": {
+"pid": "00-0036894",
+"bet": "Pat Freiermuth Over 24.5 rec yds (alt)",
+"market": "yds_alt",
+"team": "PIT",
+"role": "Starter",
+"kind": "rec",
+"line": 24.5,
+"flagged": "20261204T1015Z",
+"best": 210,
+"book": "FanDuel",
+"med": 210,
+"mkt_p": 0.321,
+"blend_p": 0.3887,
+"model_p": 0.4563,
+"ev": 0.2049,
+"ev_med": 0.2049,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"stake": 0.25,
+"ratio": 1.42,
+"bet_down_to": 171,
+"best_venue": {
+"venue": "FanDuel",
+"price": 210,
+"net": 210,
+"size_label": "",
+"captured": "2026-12-04T10:16:02.302006564Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "FanDuel",
+"net": 210,
+"ok": true
+},
+{
+"v": "DraftKings",
+"net": 179,
+"ok": true
+}
+]
+},
+"00-0035640|yds|rec|49.5": {
+"pid": "00-0035640",
+"bet": "DK Metcalf Over 49.5 rec yds (alt)",
+"market": "yds_alt",
+"team": "PIT",
+"role": "Starter",
+"kind": "rec",
+"line": 49.5,
+"flagged": "20261204T1015Z",
+"best": 233,
+"book": "DraftKings",
+"med": 233,
+"mkt_p": 0.2865,
+"blend_p": 0.3479,
+"model_p": 0.4094,
+"ev": 0.1586,
+"ev_med": 0.1586,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"stake": 0.25,
+"ratio": 1.43,
+"bet_down_to": 202,
+"best_venue": {
+"venue": "DraftKings",
+"price": 233,
+"net": 233,
+"size_label": "",
+"captured": "2026-12-04T10:16:02.368674748Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "DraftKings",
+"net": 233,
+"ok": true
+},
+{
+"v": "FanDuel",
+"net": 225,
+"ok": true
+}
+]
+},
+"00-0034383|yds|rec|29.5": {
+"pid": "00-0034383",
+"bet": "Dalton Schultz Over 29.5 rec yds (alt)",
+"market": "yds_alt",
+"team": "HOU",
+"role": "Starter",
+"kind": "rec",
+"line": 29.5,
+"flagged": "20261204T1015Z",
+"best": 178,
+"book": "FanDuel",
+"med": 178,
+"mkt_p": 0.3494,
+"blend_p": 0.4,
+"model_p": 0.4505,
+"ev": 0.1119,
+"ev_med": 0.1119,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"stake": 0.25,
+"ratio": 1.29,
+"bet_down_to": 163,
+"best_venue": {
+"venue": "FanDuel",
+"price": 178,
+"net": 178,
+"size_label": "",
+"captured": "2026-12-04T10:16:02.302006564Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "FanDuel",
+"net": 178,
+"ok": true
+},
+{
+"v": "DraftKings",
+"net": 162,
+"ok": true
+}
+]
+},
+"00-0035640|first": {
+"pid": "00-0035640",
+"bet": "DK Metcalf First TD",
+"market": "first",
+"team": "PIT",
+"role": "Starter",
+"kind": null,
+"line": null,
+"flagged": "20261204T1015Z",
+"best": 1560,
+"book": "Kalshi",
+"med": 1530,
+"mkt_p": 0.0473,
+"blend_p": 0.066,
+"model_p": 0.08063333333333333,
+"ev": 0.0955,
+"ev_med": 0.0757,
+"rule": null,
+"stake": 1.0,
+"ratio": 1.7,
+"bet_down_to": 1491,
+"best_venue": {
+"venue": "Kalshi",
+"price": 1560,
+"net": 1560,
+"size_label": "$2,690 at the ask",
+"captured": "2026-12-04T10:16:20Z",
+"fee": "taker 0.07\u00b7P\u00b7(1\u2212P) per contract",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "Kalshi",
+"net": 1560,
+"ok": true
+},
+{
+"v": "DraftKings",
+"net": 1500,
+"ok": true
+}
+]
+},
+"00-0035640|yds|rec|30.5": {
+"pid": "00-0035640",
+"bet": "DK Metcalf Over 30.5 rec yds",
+"market": "yds",
+"team": "PIT",
+"role": "Starter",
+"kind": "rec",
+"line": 30.5,
+"flagged": "20261204T1015Z",
+"best": -113,
+"book": "DraftKings",
+"med": -113,
+"mkt_p": 0.5011,
+"blend_p": 0.5584,
+"model_p": 0.6157,
+"ev": 0.0525,
+"ev_med": 0.0525,
+"rule": "main line",
+"stake": 1.0,
+"ratio": 1.23,
+"bet_down_to": -113,
+"best_venue": {
+"venue": "DraftKings",
+"price": -113,
+"net": -113,
+"size_label": "",
+"captured": "2026-12-04T10:16:02.368674748Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "DraftKings",
+"net": -113,
+"ok": true
+},
+{
+"v": "FanDuel",
+"net": -114,
+"ok": true
+}
+]
+},
+"00-0038797|any": {
+"pid": "00-0038797",
+"bet": "Emanuel Wilson Anytime TD",
+"market": "any",
+"team": "SEA",
+"role": "Bench",
+"kind": null,
+"line": null,
+"flagged": "20261204T1015Z",
+"best": 1500,
+"book": "FanDuel",
+"med": 1450,
+"mkt_p": 0.0537,
+"blend_p": 0.1852,
+"model_p": 0.31671666666666665,
+"ev": 1.9634,
+"ev_med": 1.8708,
+"rule": null,
+"stake": 0.25,
+"ratio": 5.9,
+"bet_down_to": 467,
+"best_venue": {
+"venue": "FanDuel",
+"price": 1500,
+"net": 1500,
+"size_label": "",
+"captured": "2026-12-04T10:16:09.268293433Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "FanDuel",
+"net": 1500,
+"ok": true
+},
+{
+"v": "DraftKings",
+"net": 1400,
+"ok": true
+},
+{
+"v": "Kalshi",
+"net": 1560,
+"ok": false
+}
+]
+},
+"00-0033077|yds|rush|14.5": {
+"pid": "00-0033077",
+"bet": "Dak Prescott Over 14.5 rush yds (alt)",
+"market": "yds_alt",
+"team": "DAL",
+"role": "Starter",
+"kind": "rush",
+"line": 14.5,
+"flagged": "20261204T1015Z",
+"best": 251,
+"book": "DraftKings",
+"med": 251,
+"mkt_p": 0.277,
+"blend_p": 0.3687,
+"model_p": 0.4604,
+"ev": 0.2941,
+"ev_med": 0.2941,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"stake": 0.25,
+"ratio": 1.66,
+"bet_down_to": 185,
+"best_venue": {
+"venue": "DraftKings",
+"price": 251,
+"net": 251,
+"size_label": "",
+"captured": "2026-12-04T10:16:09.268335682Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "DraftKings",
+"net": 251,
+"ok": true
+},
+{
+"v": "FanDuel",
+"net": 230,
+"ok": true
+}
+]
 }
 }
