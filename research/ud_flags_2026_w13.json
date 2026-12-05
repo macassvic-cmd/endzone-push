@@ -1818,5 +1818,145 @@
 "ud_price": -112.0,
 "flagged": "20261204T1016Z",
 "kick_utc": "2026-12-06T18:00Z"
+},
+"00-0039893|Receiving Yards|19.5|higher": {
+"pid": "00-0039893",
+"name": "Brian Thomas Jr.",
+"team": "JAX",
+"bet": "Brian Thomas Jr. Receiving Yards higher 19.5",
+"market": "yds",
+"kind": "rec",
+"stat": "Receiving Yards",
+"line": 19.5,
+"side": "higher",
+"blend": 0.6089,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.0315,
+"3-pick": 0.0586,
+"5-pick flex": 0.0809
+},
+"margin": 0.0586,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -112.0,
+"flagged": "20261205T0746Z",
+"kick_utc": "2026-12-06T18:00Z"
+},
+"00-0033293|Rush Yards|40.5|lower": {
+"pid": "00-0033293",
+"name": "Aaron Jones Sr.",
+"team": "MIN",
+"bet": "Aaron Jones Sr. Rush Yards lower 40.5",
+"market": "yds",
+"kind": "rush",
+"stat": "Rush Yards",
+"line": 40.5,
+"side": "lower",
+"blend": 0.5827,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.0053,
+"3-pick": 0.0324,
+"5-pick flex": 0.0547
+},
+"margin": 0.0324,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -112.0,
+"flagged": "20261205T0746Z",
+"kick_utc": "2026-12-06T21:25Z"
+},
+"00-0038543|Receiving Yards|112.5|lower": {
+"pid": "00-0038543",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"bet": "Jaxon Smith-Njigba Receiving Yards lower 112.5",
+"market": "yds",
+"kind": "rec",
+"stat": "Receiving Yards",
+"line": 112.5,
+"side": "lower",
+"blend": 0.5916,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.0142,
+"3-pick": 0.0413,
+"5-pick flex": 0.0636
+},
+"margin": 0.0413,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -112.0,
+"flagged": "20261205T0746Z",
+"kick_utc": "2026-12-08T01:15Z"
+},
+"00-0037525|Rush Yards|55.5|lower": {
+"pid": "00-0037525",
+"name": "Jordan Mason",
+"team": "MIN",
+"bet": "Jordan Mason Rush Yards lower 55.5",
+"market": "yds",
+"kind": "rush",
+"stat": "Rush Yards",
+"line": 55.5,
+"side": "lower",
+"blend": 0.6285,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.0511,
+"3-pick": 0.0782,
+"5-pick flex": 0.1005
+},
+"margin": 0.0782,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -113.0,
+"flagged": "20261205T0746Z",
+"kick_utc": "2026-12-06T21:25Z"
+},
+"00-0035039|Receiving Yards|8.5|higher": {
+"pid": "00-0035039",
+"name": "Stephen Carlson",
+"team": "CHI",
+"bet": "Stephen Carlson Receiving Yards higher 8.5",
+"market": "yds",
+"kind": "rec",
+"stat": "Receiving Yards",
+"line": 8.5,
+"side": "higher",
+"blend": 0.6197,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.0423,
+"3-pick": 0.0694,
+"5-pick flex": 0.0917
+},
+"margin": 0.0694,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -112.0,
+"flagged": "20261205T0746Z",
+"kick_utc": "2026-12-06T18:00Z"
 }
 }

@@ -129,5 +129,220 @@
 "paper": true
 }
 ]
+},
+"value": {
+"flagged": "20261205T0746Z",
+"parlays": [
+{
+"mode": "value",
+"legs": [
+{
+"pid": "00-0034383",
+"name": "Dalton Schultz",
+"team": "HOU",
+"game_id": "2026_13_HOU_PIT",
+"prob": 0.0184,
+"model_p": 0.0241,
+"mkt_p": 0.0128,
+"price": 12000,
+"book": "Fanatics",
+"dec": 121.0,
+"ev": 1.2264,
+"fair": 5335
+},
+{
+"pid": "00-0033555",
+"name": "Mack Hollins",
+"team": "NE",
+"game_id": "2026_13_BUF_NE",
+"prob": 0.0299,
+"model_p": 0.0438,
+"mkt_p": 0.016,
+"price": 7000,
+"book": "Fanatics",
+"dec": 71.0,
+"ev": 1.1229,
+"fair": 3244
+},
+{
+"pid": "00-0039923",
+"name": "J.J. McCarthy",
+"team": "NYG",
+"game_id": "2026_13_SF_NYG",
+"prob": 0.0161,
+"model_p": 0.021,
+"mkt_p": 0.0112,
+"price": 12000,
+"book": "Fanatics",
+"dec": 121.0,
+"ev": 0.9481,
+"fair": 6111
+},
+{
+"pid": "00-0029604",
+"name": "Kirk Cousins",
+"team": "MIN",
+"game_id": "2026_13_CAR_MIN",
+"prob": 0.0063,
+"model_p": 0.0073,
+"mkt_p": 0.0053,
+"price": 25000,
+"book": "Fanatics",
+"dec": 251.0,
+"ev": 0.5813,
+"fair": 15773
+}
+],
+"n": 4,
+"prob": 0.0,
+"fair": 1792026959,
+"offered": 26091726000,
+"dec": 260917261.0,
+"ev": 13.5599,
+"stake": 0.0,
+"hits_every": 17920271,
+"paper": true
+},
+{
+"mode": "value",
+"legs": [
+{
+"pid": "00-0034383",
+"name": "Dalton Schultz",
+"team": "HOU",
+"game_id": "2026_13_HOU_PIT",
+"prob": 0.0184,
+"model_p": 0.0241,
+"mkt_p": 0.0128,
+"price": 12000,
+"book": "Fanatics",
+"dec": 121.0,
+"ev": 1.2264,
+"fair": 5335
+},
+{
+"pid": "00-0033555",
+"name": "Mack Hollins",
+"team": "NE",
+"game_id": "2026_13_BUF_NE",
+"prob": 0.0299,
+"model_p": 0.0438,
+"mkt_p": 0.016,
+"price": 7000,
+"book": "Fanatics",
+"dec": 71.0,
+"ev": 1.1229,
+"fair": 3244
+},
+{
+"pid": "00-0039923",
+"name": "J.J. McCarthy",
+"team": "NYG",
+"game_id": "2026_13_SF_NYG",
+"prob": 0.0161,
+"model_p": 0.021,
+"mkt_p": 0.0112,
+"price": 12000,
+"book": "Fanatics",
+"dec": 121.0,
+"ev": 0.9481,
+"fair": 6111
+},
+{
+"pid": "00-0039041",
+"name": "Elijah Higgins",
+"team": "ARI",
+"game_id": "2026_13_PHI_ARI",
+"prob": 0.0059,
+"model_p": 0.0043,
+"mkt_p": 0.0075,
+"price": 25000,
+"book": "Fanatics",
+"dec": 251.0,
+"ev": 0.4809,
+"fair": 16849
+}
+],
+"n": 4,
+"prob": 0.0,
+"fair": 1913520319,
+"offered": 26091726000,
+"dec": 260917261.0,
+"ev": 12.6355,
+"stake": 0.0,
+"hits_every": 19135204,
+"paper": true
+},
+{
+"mode": "value",
+"legs": [
+{
+"pid": "00-0034383",
+"name": "Dalton Schultz",
+"team": "HOU",
+"game_id": "2026_13_HOU_PIT",
+"prob": 0.0184,
+"model_p": 0.0241,
+"mkt_p": 0.0128,
+"price": 12000,
+"book": "Fanatics",
+"dec": 121.0,
+"ev": 1.2264,
+"fair": 5335
+},
+{
+"pid": "00-0033555",
+"name": "Mack Hollins",
+"team": "NE",
+"game_id": "2026_13_BUF_NE",
+"prob": 0.0299,
+"model_p": 0.0438,
+"mkt_p": 0.016,
+"price": 7000,
+"book": "Fanatics",
+"dec": 71.0,
+"ev": 1.1229,
+"fair": 3244
+},
+{
+"pid": "00-0039923",
+"name": "J.J. McCarthy",
+"team": "NYG",
+"game_id": "2026_13_SF_NYG",
+"prob": 0.0161,
+"model_p": 0.021,
+"mkt_p": 0.0112,
+"price": 12000,
+"book": "Fanatics",
+"dec": 121.0,
+"ev": 0.9481,
+"fair": 6111
+},
+{
+"pid": "00-0039793",
+"name": "AJ Barner",
+"team": "SEA",
+"game_id": "2026_13_DAL_SEA",
+"prob": 0.0773,
+"model_p": 0.0986,
+"mkt_p": 0.0561,
+"price": 1700,
+"book": "DraftKings",
+"dec": 18.0,
+"ev": 0.3914,
+"fair": 1194
+}
+],
+"n": 4,
+"prob": 0.0,
+"fair": 146051264,
+"offered": 1871119700,
+"dec": 18711198.0,
+"ev": 11.8114,
+"stake": 0.0,
+"hits_every": 1460514,
+"paper": true
+}
+]
 }
 }
