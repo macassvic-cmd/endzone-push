@@ -5168,5 +5168,340 @@
 "ok": true
 }
 ]
+},
+"00-0040563|any": {
+"pid": "00-0040563",
+"bet": "Efton Chism III Anytime TD",
+"market": "any",
+"team": "NE",
+"role": "Bench",
+"kind": null,
+"line": null,
+"flagged": "20261205T2248Z",
+"best": 1900,
+"book": "FanDuel",
+"med": 1430,
+"mkt_p": 0.0598,
+"blend_p": 0.0827,
+"model_p": 0.10566666666666667,
+"ev": 0.6548,
+"ev_med": 0.2659,
+"rule": null,
+"stake": 0.25,
+"ratio": 1.77,
+"bet_down_to": 1170,
+"best_venue": {
+"venue": "FanDuel",
+"price": 1900,
+"net": 1900,
+"size_label": "",
+"captured": "2026-12-05T22:48:22Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "FanDuel",
+"net": 1900,
+"ok": true
+},
+{
+"v": "Fanatics",
+"net": 1700,
+"ok": true
+},
+{
+"v": "Polymarket (US)",
+"net": 1567,
+"ok": true
+},
+{
+"v": "Kalshi",
+"net": 1560,
+"ok": true
+},
+{
+"v": "DraftKings",
+"net": 1300,
+"ok": true
+},
+{
+"v": "Caesars",
+"net": 1300,
+"ok": true
+},
+{
+"v": "Polymarket",
+"net": 1285,
+"ok": true
+},
+{
+"v": "BetRivers",
+"net": 1100,
+"ok": true
+},
+{
+"v": "ProphetX",
+"net": 1813,
+"ok": false
+},
+{
+"v": "Novig",
+"net": 1718,
+"ok": false
+}
+]
+},
+"00-0039739|yds|rec|14.5": {
+"pid": "00-0039739",
+"bet": "Roman Wilson Over 14.5 rec yds (alt)",
+"market": "yds_alt",
+"team": "PIT",
+"role": "Bench",
+"kind": "rec",
+"line": 14.5,
+"flagged": "20261205T2248Z",
+"best": 240,
+"book": "FanDuel",
+"med": 240,
+"mkt_p": 0.3024,
+"blend_p": 0.3821,
+"model_p": 0.4618,
+"ev": 0.2991,
+"ev_med": 0.2991,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"stake": 0.25,
+"ratio": 1.53,
+"bet_down_to": 175,
+"best_venue": {
+"venue": "Polymarket (US)",
+"price": 245,
+"net": 245,
+"size_label": "",
+"captured": "2026-12-05T22:48:54Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "Polymarket (US)",
+"net": 245,
+"ok": true
+},
+{
+"v": "FanDuel",
+"net": 240,
+"ok": true
+},
+{
+"v": "ProphetX",
+"net": 220,
+"ok": true
+},
+{
+"v": "Polymarket",
+"net": 202,
+"ok": true
+},
+{
+"v": "DraftKings",
+"net": 189,
+"ok": true
+}
+]
+},
+"00-0040583|first": {
+"pid": "00-0040583",
+"bet": "Woody Marks First TD",
+"market": "first",
+"team": "HOU",
+"role": "Rotational",
+"kind": null,
+"line": null,
+"flagged": "20261205T2248Z",
+"best": 1400,
+"book": "DraftKings",
+"med": 1300,
+"mkt_p": 0.0546,
+"blend_p": 0.0755,
+"model_p": 0.08416666666666667,
+"ev": 0.1325,
+"ev_med": 0.057,
+"rule": null,
+"stake": 1.0,
+"ratio": 1.54,
+"bet_down_to": 1291,
+"best_venue": {
+"venue": "Novig",
+"price": 1438,
+"net": 1438,
+"size_label": "size unknown, confirm in app",
+"captured": "2026-12-05T22:48:17Z",
+"fee": "none on pregame straight trades",
+"fee_confirmed": false
+},
+"venues": [
+{
+"v": "Novig",
+"net": 1438,
+"ok": true
+},
+{
+"v": "DraftKings",
+"net": 1400,
+"ok": true
+},
+{
+"v": "Polymarket (US)",
+"net": 1329,
+"ok": true
+},
+{
+"v": "Kalshi",
+"net": 1322,
+"ok": true
+},
+{
+"v": "Caesars",
+"net": 1300,
+"ok": true
+},
+{
+"v": "FanDuel",
+"net": 1300,
+"ok": true
+},
+{
+"v": "ProphetX",
+"net": 1225,
+"ok": true
+},
+{
+"v": "BetMGM",
+"net": 1150,
+"ok": true
+},
+{
+"v": "Fanatics",
+"net": 1000,
+"ok": true
+},
+{
+"v": "BetRivers",
+"net": 850,
+"ok": true
+}
+]
+},
+"00-0040648|yds|rec|14.5": {
+"pid": "00-0040648",
+"bet": "Tory Horton Over 14.5 rec yds (alt)",
+"market": "yds_alt",
+"team": "SEA",
+"role": "Bench",
+"kind": "rec",
+"line": 14.5,
+"flagged": "20261205T2248Z",
+"best": 240,
+"book": "FanDuel",
+"med": 240,
+"mkt_p": 0.2918,
+"blend_p": 0.3504,
+"model_p": 0.4089,
+"ev": 0.1912,
+"ev_med": 0.1912,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"stake": 0.25,
+"ratio": 1.4,
+"bet_down_to": 200,
+"best_venue": {
+"venue": "FanDuel",
+"price": 240,
+"net": 240,
+"size_label": "",
+"captured": "2026-12-05T22:47:59Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "FanDuel",
+"net": 240,
+"ok": true
+},
+{
+"v": "Polymarket (US)",
+"net": 223,
+"ok": true
+},
+{
+"v": "DraftKings",
+"net": 209,
+"ok": true
+},
+{
+"v": "ProphetX",
+"net": 196,
+"ok": true
+}
+]
+},
+"00-0038797|yds|rush|29.5": {
+"pid": "00-0038797",
+"bet": "Emanuel Wilson Over 29.5 rush yds (alt)",
+"market": "yds_alt",
+"team": "SEA",
+"role": "Bench",
+"kind": "rush",
+"line": 29.5,
+"flagged": "20261205T2248Z",
+"best": 220,
+"book": "BetRivers",
+"med": 220,
+"mkt_p": 0.3237,
+"blend_p": 0.339,
+"model_p": 0.3543,
+"ev": 0.0848,
+"ev_med": 0.0848,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"stake": 0.25,
+"ratio": 1.09,
+"bet_down_to": 210,
+"best_venue": {
+"venue": "BetRivers",
+"price": 220,
+"net": 220,
+"size_label": "",
+"captured": "2026-12-05T22:48:26Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "BetRivers",
+"net": 220,
+"ok": true
+},
+{
+"v": "FanDuel",
+"net": 188,
+"ok": true
+},
+{
+"v": "DraftKings",
+"net": 186,
+"ok": true
+},
+{
+"v": "Polymarket (US)",
+"net": 186,
+"ok": true
+},
+{
+"v": "Caesars",
+"net": 171,
+"ok": true
+}
+]
 }
 }

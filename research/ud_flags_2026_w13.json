@@ -1958,5 +1958,593 @@
 "ud_price": -112.0,
 "flagged": "20261205T0746Z",
 "kick_utc": "2026-12-06T18:00Z"
+},
+"00-0038542|Receiving Yards|32.5|lower": {
+"pid": "00-0038542",
+"name": "Bijan Robinson",
+"team": "ATL",
+"bet": "Bijan Robinson Receiving Yards lower 32.5",
+"market": "yds",
+"kind": "rec",
+"stat": "Receiving Yards",
+"line": 32.5,
+"side": "lower",
+"blend": 0.6225,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.0451,
+"3-pick": 0.0722,
+"5-pick flex": 0.0945
+},
+"margin": 0.0722,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -112.0,
+"flagged": "20261205T2249Z",
+"kick_utc": "2026-12-06T18:00Z"
+},
+"00-0036555|Rush Yards|68.5|higher": {
+"pid": "00-0036555",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"bet": "Chuba Hubbard Rush Yards higher 68.5",
+"market": "yds",
+"kind": "rush",
+"stat": "Rush Yards",
+"line": 68.5,
+"side": "higher",
+"blend": 0.5936,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.0162,
+"3-pick": 0.0433,
+"5-pick flex": 0.0656
+},
+"margin": 0.0433,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -112.0,
+"flagged": "20261205T2249Z",
+"kick_utc": "2026-12-06T21:25Z"
+},
+"00-0038543|Receiving Yards|113.5|lower": {
+"pid": "00-0038543",
+"name": "Jaxon Smith-Njigba",
+"team": "SEA",
+"bet": "Jaxon Smith-Njigba Receiving Yards lower 113.5",
+"market": "yds",
+"kind": "rec",
+"stat": "Receiving Yards",
+"line": 113.5,
+"side": "lower",
+"blend": 0.5976,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.0202,
+"3-pick": 0.0473,
+"5-pick flex": 0.0696
+},
+"margin": 0.0473,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -112.0,
+"flagged": "20261205T2249Z",
+"kick_utc": "2026-12-08T01:15Z"
+},
+"00-0040718|Receiving Yards|16.5|lower": {
+"pid": "00-0040718",
+"name": "Travis Hunter",
+"team": "JAX",
+"bet": "Travis Hunter Receiving Yards lower 16.5",
+"market": "yds",
+"kind": "rec",
+"stat": "Receiving Yards",
+"line": 16.5,
+"side": "lower",
+"blend": 0.6875,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.1101,
+"3-pick": 0.1372,
+"5-pick flex": 0.1595
+},
+"margin": 0.1372,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -112.0,
+"flagged": "20261205T2249Z",
+"kick_utc": "2026-12-06T18:00Z"
+},
+"00-0035229|Receiving Yards|47.5|lower": {
+"pid": "00-0035229",
+"name": "T.J. Hockenson",
+"team": "MIN",
+"bet": "T.J. Hockenson Receiving Yards lower 47.5",
+"market": "yds",
+"kind": "rec",
+"stat": "Receiving Yards",
+"line": 47.5,
+"side": "lower",
+"blend": 0.5806,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.0032,
+"3-pick": 0.0303,
+"5-pick flex": 0.0526
+},
+"margin": 0.0303,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -113.0,
+"flagged": "20261205T2249Z",
+"kick_utc": "2026-12-06T21:25Z"
+},
+"00-0037256|Rush Yards|7.5|higher": {
+"pid": "00-0037256",
+"name": "Rachaad White",
+"team": "WAS",
+"bet": "Rachaad White Rush Yards higher 7.5",
+"market": "yds",
+"kind": "rush",
+"stat": "Rush Yards",
+"line": 7.5,
+"side": "higher",
+"blend": 0.5839,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.0065,
+"3-pick": 0.0336,
+"5-pick flex": 0.0559
+},
+"margin": 0.0336,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -112.0,
+"flagged": "20261205T2249Z",
+"kick_utc": "2026-12-06T18:00Z"
+},
+"00-0039875|Rush Yards|6.5|lower": {
+"pid": "00-0039875",
+"name": "Ray Davis",
+"team": "BUF",
+"bet": "Ray Davis Rush Yards lower 6.5",
+"market": "yds",
+"kind": "rush",
+"stat": "Rush Yards",
+"line": 6.5,
+"side": "lower",
+"blend": 0.6929,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.1155,
+"3-pick": 0.1426,
+"5-pick flex": 0.1649
+},
+"margin": 0.1426,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -112.0,
+"flagged": "20261205T2249Z",
+"kick_utc": "2026-12-06T21:25Z"
+},
+"00-0040198|Rush Yards|49.5|higher": {
+"pid": "00-0040198",
+"name": "Ollie Gordon II",
+"team": "MIA",
+"bet": "Ollie Gordon II Rush Yards higher 49.5",
+"market": "yds",
+"kind": "rush",
+"stat": "Rush Yards",
+"line": 49.5,
+"side": "higher",
+"blend": 0.6175,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.0401,
+"3-pick": 0.0672,
+"5-pick flex": 0.0895
+},
+"margin": 0.0672,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -112.0,
+"flagged": "20261205T2249Z",
+"kick_utc": "2026-12-06T21:05Z"
+},
+"00-0040242|Rush Yards|54.5|lower": {
+"pid": "00-0040242",
+"name": "Jacory Croskey-Merritt",
+"team": "WAS",
+"bet": "Jacory Croskey-Merritt Rush Yards lower 54.5",
+"market": "yds",
+"kind": "rush",
+"stat": "Rush Yards",
+"line": 54.5,
+"side": "lower",
+"blend": 0.6298,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.0524,
+"3-pick": 0.0795,
+"5-pick flex": 0.1018
+},
+"margin": 0.0795,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -112.0,
+"flagged": "20261205T2249Z",
+"kick_utc": "2026-12-06T18:00Z"
+},
+"00-0039923|Rush Yards|14.5|higher": {
+"pid": "00-0039923",
+"name": "J.J. McCarthy",
+"team": "NYG",
+"bet": "J.J. McCarthy Rush Yards higher 14.5",
+"market": "yds",
+"kind": "rush",
+"stat": "Rush Yards",
+"line": 14.5,
+"side": "higher",
+"blend": 0.587,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.0096,
+"3-pick": 0.0367,
+"5-pick flex": 0.059
+},
+"margin": 0.0367,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -112.0,
+"flagged": "20261205T2249Z",
+"kick_utc": "2026-12-06T18:00Z"
+},
+"00-0033555|Receiving Yards|26.5|higher": {
+"pid": "00-0033555",
+"name": "Mack Hollins",
+"team": "NE",
+"bet": "Mack Hollins Receiving Yards higher 26.5",
+"market": "yds",
+"kind": "rec",
+"stat": "Receiving Yards",
+"line": 26.5,
+"side": "higher",
+"blend": 0.6272,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.0498,
+"3-pick": 0.0769,
+"5-pick flex": 0.0992
+},
+"margin": 0.0769,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -112.0,
+"flagged": "20261205T2249Z",
+"kick_utc": "2026-12-06T21:25Z"
+},
+"00-0038951|Rush Yards|18.5|lower": {
+"pid": "00-0038951",
+"name": "Sean Tucker",
+"team": "TB",
+"bet": "Sean Tucker Rush Yards lower 18.5",
+"market": "yds",
+"kind": "rush",
+"stat": "Rush Yards",
+"line": 18.5,
+"side": "lower",
+"blend": 0.7301,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.1527,
+"3-pick": 0.1798,
+"5-pick flex": 0.2021
+},
+"margin": 0.1798,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -112.0,
+"flagged": "20261205T2249Z",
+"kick_utc": "2026-12-06T18:00Z"
+},
+"00-0038454|Rush Yards|14.5|lower": {
+"pid": "00-0038454",
+"name": "Keaton Mitchell",
+"team": "LAC",
+"bet": "Keaton Mitchell Rush Yards lower 14.5",
+"market": "yds",
+"kind": "rush",
+"stat": "Rush Yards",
+"line": 14.5,
+"side": "lower",
+"blend": 0.7156,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.1382,
+"3-pick": 0.1653,
+"5-pick flex": 0.1876
+},
+"margin": 0.1653,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -112.0,
+"flagged": "20261205T2249Z",
+"kick_utc": "2026-12-06T18:00Z"
+},
+"00-0038454|Receiving Yards|6.5|lower": {
+"pid": "00-0038454",
+"name": "Keaton Mitchell",
+"team": "LAC",
+"bet": "Keaton Mitchell Receiving Yards lower 6.5",
+"market": "yds",
+"kind": "rec",
+"stat": "Receiving Yards",
+"line": 6.5,
+"side": "lower",
+"blend": 0.664,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.0866,
+"3-pick": 0.1137,
+"5-pick flex": 0.136
+},
+"margin": 0.1137,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -117.0,
+"flagged": "20261205T2249Z",
+"kick_utc": "2026-12-06T18:00Z"
+},
+"00-0040522|Receiving Yards|12.5|lower": {
+"pid": "00-0040522",
+"name": "Xavier Restrepo",
+"team": "TEN",
+"bet": "Xavier Restrepo Receiving Yards lower 12.5",
+"market": "yds",
+"kind": "rec",
+"stat": "Receiving Yards",
+"line": 12.5,
+"side": "lower",
+"blend": 0.6821,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.1047,
+"3-pick": 0.1318,
+"5-pick flex": 0.1541
+},
+"margin": 0.1318,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -112.0,
+"flagged": "20261205T2249Z",
+"kick_utc": "2026-12-06T18:00Z"
+},
+"00-0034844|Rush Yards|51.5|lower": {
+"pid": "00-0034844",
+"name": "Saquon Barkley",
+"team": "PHI",
+"bet": "Saquon Barkley Rush Yards lower 51.5",
+"market": "yds",
+"kind": "rush",
+"stat": "Rush Yards",
+"line": 51.5,
+"side": "lower",
+"blend": 0.6315,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.0541,
+"3-pick": 0.0812,
+"5-pick flex": 0.1035
+},
+"margin": 0.0812,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -112.0,
+"flagged": "20261205T2249Z",
+"kick_utc": "2026-12-06T21:05Z"
+},
+"00-0038397|Rush Yards|7.5|lower": {
+"pid": "00-0038397",
+"name": "Evan Hull",
+"team": "ARI",
+"bet": "Evan Hull Rush Yards lower 7.5",
+"market": "yds",
+"kind": "rush",
+"stat": "Rush Yards",
+"line": 7.5,
+"side": "lower",
+"blend": 0.6008,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.0234,
+"3-pick": 0.0505,
+"5-pick flex": 0.0728
+},
+"margin": 0.0505,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -112.0,
+"flagged": "20261205T2249Z",
+"kick_utc": "2026-12-06T21:05Z"
+},
+"00-0039577|Rush Yards|4.5|lower": {
+"pid": "00-0039577",
+"name": "Kedon Slovis",
+"team": "ARI",
+"bet": "Kedon Slovis Rush Yards lower 4.5",
+"market": "yds",
+"kind": "rush",
+"stat": "Rush Yards",
+"line": 4.5,
+"side": "lower",
+"blend": 0.646,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.0686,
+"3-pick": 0.0957,
+"5-pick flex": 0.118
+},
+"margin": 0.0957,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -112.0,
+"flagged": "20261205T2249Z",
+"kick_utc": "2026-12-06T21:05Z"
+},
+"00-0039344|Rush Yards|6.5|lower": {
+"pid": "00-0039344",
+"name": "Jonathon Brooks",
+"team": "CAR",
+"bet": "Jonathon Brooks Rush Yards lower 6.5",
+"market": "yds",
+"kind": "rush",
+"stat": "Rush Yards",
+"line": 6.5,
+"side": "lower",
+"blend": 0.6849,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.1075,
+"3-pick": 0.1346,
+"5-pick flex": 0.1569
+},
+"margin": 0.1346,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -112.0,
+"flagged": "20261205T2249Z",
+"kick_utc": "2026-12-06T21:25Z"
+},
+"00-0036630|Receiving Yards|13.5|lower": {
+"pid": "00-0036630",
+"name": "Tylan Wallace",
+"team": "CLE",
+"bet": "Tylan Wallace Receiving Yards lower 13.5",
+"market": "yds",
+"kind": "rec",
+"stat": "Receiving Yards",
+"line": 13.5,
+"side": "lower",
+"blend": 0.5982,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.0208,
+"3-pick": 0.0479,
+"5-pick flex": 0.0702
+},
+"margin": 0.0479,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -112.0,
+"flagged": "20261205T2249Z",
+"kick_utc": "2026-12-06T18:00Z"
+},
+"00-0040172|Receiving Yards|21.5|lower": {
+"pid": "00-0040172",
+"name": "Jordan Watkins",
+"team": "SF",
+"bet": "Jordan Watkins Receiving Yards lower 21.5",
+"market": "yds",
+"kind": "rec",
+"stat": "Receiving Yards",
+"line": 21.5,
+"side": "lower",
+"blend": 0.6039,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.0265,
+"3-pick": 0.0536,
+"5-pick flex": 0.0759
+},
+"margin": 0.0536,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -112.0,
+"flagged": "20261205T2249Z",
+"kick_utc": "2026-12-06T18:00Z"
 }
 }
