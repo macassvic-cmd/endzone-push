@@ -7,7 +7,7 @@
 "rule": "sunday_0923",
 "decision_at": "2026-12-06T17:23:00Z",
 "status": "pending",
-"as_of": "20261205T2318Z",
+"as_of": "20261205T2330Z",
 "edges": [
 {
 "bet": "Keleki Latu Anytime TD",
@@ -32,7 +32,7 @@
 "ev_med": 1.0843,
 "rule": null,
 "bet_down_to": 1714,
-"captured": "2026-12-05T23:19:08.890317608Z",
+"captured": "2026-12-05T23:31:30.750392883Z",
 "cap_rank": 2,
 "window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
 "quota": null,
@@ -44,7 +44,7 @@
 "price": 4000,
 "net": 4000,
 "size_label": "",
-"captured": "2026-12-05T23:19:08.890317608Z",
+"captured": "2026-12-05T23:31:30.750392883Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -66,13 +66,13 @@
 "med": 220,
 "nbooks": 2,
 "mkt_p": 0.3093,
-"model_p": 0.6091,
+"model_p": 0.6092,
 "blend_p": 0.4592,
-"ev": 0.4694,
-"ev_med": 0.4694,
+"ev": 0.4696,
+"ev_med": 0.4696,
 "rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
 "bet_down_to": 129,
-"captured": "2026-12-05T23:19:08.83936781Z",
+"captured": "2026-12-05T23:31:23.277530108Z",
 "cap_rank": 6,
 "window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
 "quota": null,
@@ -87,7 +87,7 @@
 "price": 220,
 "net": 220,
 "size_label": "",
-"captured": "2026-12-05T23:19:08.83936781Z",
+"captured": "2026-12-05T23:31:23.277530108Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -115,7 +115,7 @@
 "ev_med": 0.3682,
 "rule": null,
 "bet_down_to": 1175,
-"captured": "2026-12-05T23:19:08.83936781Z",
+"captured": "2026-12-05T23:31:23.277530108Z",
 "cap_rank": 12,
 "window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
 "quota": null,
@@ -127,7 +127,7 @@
 "price": 1900,
 "net": 1900,
 "size_label": "",
-"captured": "2026-12-05T23:19:08.83936781Z",
+"captured": "2026-12-05T23:31:23.277530108Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -149,13 +149,13 @@
 "med": -112,
 "nbooks": 2,
 "mkt_p": 0.5,
-"model_p": 0.6283,
-"blend_p": 0.5641,
-"ev": 0.0678,
-"ev_med": 0.0678,
+"model_p": 0.6322,
+"blend_p": 0.5661,
+"ev": 0.0716,
+"ev_med": 0.0716,
 "rule": "main line",
 "bet_down_to": -116,
-"captured": "2026-12-05T23:19:08.890317608Z",
+"captured": "2026-12-05T23:31:30.750392883Z",
 "cap_rank": 24,
 "window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
 "quota": "yard_floor",
@@ -170,15 +170,15 @@
 "price": -112,
 "net": -112,
 "size_label": "",
-"captured": "2026-12-05T23:19:08.890317608Z",
+"captured": "2026-12-05T23:31:30.750392883Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
 }
 ],
 "n": 4,
-"seen_at": "2026-12-05T23:18:13Z",
-"kick_min": 1326.8
+"seen_at": "2026-12-05T23:30:40Z",
+"kick_min": 1314.3
 },
 "2026_13_CAR_MIN": {
 "game_id": "2026_13_CAR_MIN",
@@ -188,7 +188,7 @@
 "rule": "sunday_0923",
 "decision_at": "2026-12-06T17:23:00Z",
 "status": "pending",
-"as_of": "20261205T2318Z",
+"as_of": "20261205T2330Z",
 "edges": [
 {
 "bet": "Cody White Anytime TD",
@@ -207,25 +207,25 @@
 "med": 1300,
 "nbooks": 2,
 "mkt_p": 0.063,
-"model_p": 0.1544,
-"blend_p": 0.1087,
-"ev": 0.6303,
-"ev_med": 0.5217,
+"model_p": 0.15553333333333333,
+"blend_p": 0.1093,
+"ev": 0.6388,
+"ev_med": 0.5296,
 "rule": null,
-"bet_down_to": 866,
-"captured": "2026-12-05T23:19:16.484301143Z",
+"bet_down_to": 861,
+"captured": "2026-12-05T23:31:30.750392883Z",
 "cap_rank": 4,
 "window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
 "quota": null,
 "alt": null,
 "listed": null,
-"ratio": 2.45,
+"ratio": 2.47,
 "best_venue": {
 "venue": "DraftKings",
 "price": 1400,
 "net": 1400,
 "size_label": "",
-"captured": "2026-12-05T23:19:16.484301143Z",
+"captured": "2026-12-05T23:31:30.750392883Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -246,14 +246,14 @@
 "book": "DraftKings",
 "med": 292,
 "nbooks": 2,
-"mkt_p": 0.2593,
-"model_p": 0.4294,
-"blend_p": 0.3443,
-"ev": 0.3498,
-"ev_med": 0.3498,
+"mkt_p": 0.2554,
+"model_p": 0.4291,
+"blend_p": 0.3422,
+"ev": 0.3416,
+"ev_med": 0.3416,
 "rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
-"bet_down_to": 205,
-"captured": "2026-12-05T23:19:16.484301143Z",
+"bet_down_to": 207,
+"captured": "2026-12-05T23:31:30.750392883Z",
 "cap_rank": 14,
 "window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
 "quota": null,
@@ -262,13 +262,13 @@
 "DraftKings",
 "FanDuel"
 ],
-"ratio": 1.66,
+"ratio": 1.68,
 "best_venue": {
 "venue": "DraftKings",
 "price": 292,
 "net": 292,
 "size_label": "",
-"captured": "2026-12-05T23:19:16.484301143Z",
+"captured": "2026-12-05T23:31:30.750392883Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -296,7 +296,7 @@
 "ev_med": 0.1192,
 "rule": "main line",
 "bet_down_to": -126,
-"captured": "2026-12-05T23:19:16.485827743Z",
+"captured": "2026-12-05T23:31:23.277530108Z",
 "cap_rank": 18,
 "window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
 "quota": "yard_floor",
@@ -311,15 +311,15 @@
 "price": -110,
 "net": -110,
 "size_label": "",
-"captured": "2026-12-05T23:19:16.485827743Z",
+"captured": "2026-12-05T23:31:23.277530108Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
 }
 ],
 "n": 3,
-"seen_at": "2026-12-05T23:18:13Z",
-"kick_min": 1326.8
+"seen_at": "2026-12-05T23:30:40Z",
+"kick_min": 1314.3
 },
 "2026_13_CIN_CLE": {
 "game_id": "2026_13_CIN_CLE",
@@ -329,11 +329,11 @@
 "rule": "sunday_0923",
 "decision_at": "2026-12-06T17:23:00Z",
 "status": "pending",
-"as_of": "20261205T2318Z",
+"as_of": "20261205T2330Z",
 "edges": [],
 "n": 0,
-"seen_at": "2026-12-05T23:18:13Z",
-"kick_min": 1121.8
+"seen_at": "2026-12-05T23:30:40Z",
+"kick_min": 1109.3
 },
 "2026_13_DAL_SEA": {
 "game_id": "2026_13_DAL_SEA",
@@ -343,7 +343,7 @@
 "rule": "final",
 "decision_at": null,
 "status": "pending",
-"as_of": "20261205T2318Z",
+"as_of": "20261205T2330Z",
 "edges": [
 {
 "bet": "Nick Kallerup Anytime TD",
@@ -368,7 +368,7 @@
 "ev_med": 1.3078,
 "rule": null,
 "bet_down_to": 856,
-"captured": "2026-12-05T23:19:27.518121996Z",
+"captured": "2026-12-05T23:31:40.098229641Z",
 "cap_rank": 1,
 "window": "2026-12-07T22:15:00Z..2026-12-08T01:15:00Z",
 "quota": null,
@@ -380,7 +380,7 @@
 "price": 2000,
 "net": 2000,
 "size_label": "",
-"captured": "2026-12-05T23:19:27.518121996Z",
+"captured": "2026-12-05T23:31:40.098229641Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -402,13 +402,13 @@
 "med": 251,
 "nbooks": 2,
 "mkt_p": 0.2755,
-"model_p": 0.4615,
-"blend_p": 0.3685,
-"ev": 0.2934,
-"ev_med": 0.2934,
+"model_p": 0.4631,
+"blend_p": 0.3693,
+"ev": 0.2963,
+"ev_med": 0.2963,
 "rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
 "bet_down_to": 185,
-"captured": "2026-12-05T23:19:27.518121996Z",
+"captured": "2026-12-05T23:31:40.098229641Z",
 "cap_rank": 2,
 "window": "2026-12-07T22:15:00Z..2026-12-08T01:15:00Z",
 "quota": null,
@@ -423,7 +423,7 @@
 "price": 251,
 "net": 251,
 "size_label": "",
-"captured": "2026-12-05T23:19:27.518121996Z",
+"captured": "2026-12-05T23:31:40.098229641Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -445,13 +445,13 @@
 "med": 237,
 "nbooks": 2,
 "mkt_p": 0.2854,
-"model_p": 0.4731,
-"blend_p": 0.3792,
-"ev": 0.2781,
-"ev_med": 0.2781,
+"model_p": 0.47,
+"blend_p": 0.3777,
+"ev": 0.2729,
+"ev_med": 0.2729,
 "rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
-"bet_down_to": 177,
-"captured": "2026-12-05T23:19:27.518121996Z",
+"bet_down_to": 178,
+"captured": "2026-12-05T23:31:40.098229641Z",
 "cap_rank": 3,
 "window": "2026-12-07T22:15:00Z..2026-12-08T01:15:00Z",
 "quota": null,
@@ -460,13 +460,13 @@
 "DraftKings",
 "FanDuel"
 ],
-"ratio": 1.66,
+"ratio": 1.65,
 "best_venue": {
 "venue": "DraftKings",
 "price": 237,
 "net": 237,
 "size_label": "",
-"captured": "2026-12-05T23:19:27.518121996Z",
+"captured": "2026-12-05T23:31:40.098229641Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -488,13 +488,13 @@
 "med": 240,
 "nbooks": 2,
 "mkt_p": 0.2918,
-"model_p": 0.4113,
-"blend_p": 0.3516,
-"ev": 0.1953,
-"ev_med": 0.1953,
+"model_p": 0.4097,
+"blend_p": 0.3508,
+"ev": 0.1926,
+"ev_med": 0.1926,
 "rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
-"bet_down_to": 199,
-"captured": "2026-12-05T23:19:27.363967037Z",
+"bet_down_to": 200,
+"captured": "2026-12-05T23:31:40.019246971Z",
 "cap_rank": 4,
 "window": "2026-12-07T22:15:00Z..2026-12-08T01:15:00Z",
 "quota": null,
@@ -503,13 +503,13 @@
 "DraftKings",
 "FanDuel"
 ],
-"ratio": 1.41,
+"ratio": 1.4,
 "best_venue": {
 "venue": "FanDuel",
 "price": 240,
 "net": 240,
 "size_label": "",
-"captured": "2026-12-05T23:19:27.363967037Z",
+"captured": "2026-12-05T23:31:40.019246971Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -537,7 +537,7 @@
 "ev_med": 0.1404,
 "rule": null,
 "bet_down_to": 296,
-"captured": "2026-12-05T23:19:47Z",
+"captured": "2026-12-05T23:32:02Z",
 "cap_rank": 5,
 "window": "2026-12-07T22:15:00Z..2026-12-08T01:15:00Z",
 "quota": null,
@@ -549,51 +549,8 @@
 "price": 421,
 "net": 421,
 "size_label": "$373 at the ask",
-"captured": "2026-12-05T23:19:47Z",
+"captured": "2026-12-05T23:32:02Z",
 "fee": "taker 0.07\u00b7P\u00b7(1\u2212P) per contract",
-"fee_confirmed": true
-}
-},
-{
-"bet": "Sam Darnold Over 14.5 rush yds (alt)",
-"pid": "00-0034869",
-"market": "yds_alt",
-"kind": "rush",
-"line": 14.5,
-"team": "SEA",
-"game_id": "2026_13_DAL_SEA",
-"role": "Starter",
-"group": "main",
-"routed": null,
-"stake": 0.25,
-"best": 290,
-"book": "FanDuel",
-"med": 290,
-"nbooks": 2,
-"mkt_p": 0.274,
-"model_p": 0.2776,
-"blend_p": 0.2758,
-"ev": 0.0757,
-"ev_med": 0.0757,
-"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
-"bet_down_to": 281,
-"captured": "2026-12-05T23:19:27.363967037Z",
-"cap_rank": 6,
-"window": "2026-12-07T22:15:00Z..2026-12-08T01:15:00Z",
-"quota": null,
-"alt": true,
-"listed": [
-"DraftKings",
-"FanDuel"
-],
-"ratio": 1.01,
-"best_venue": {
-"venue": "FanDuel",
-"price": 290,
-"net": 290,
-"size_label": "",
-"captured": "2026-12-05T23:19:27.363967037Z",
-"fee": "none (vig in the price)",
 "fee_confirmed": true
 }
 },
@@ -614,14 +571,14 @@
 "med": 250,
 "nbooks": 2,
 "mkt_p": 0.2803,
-"model_p": 0.332,
-"blend_p": 0.3061,
-"ev": 0.0715,
-"ev_med": 0.0715,
+"model_p": 0.3314,
+"blend_p": 0.3058,
+"ev": 0.0705,
+"ev_med": 0.0705,
 "rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
 "bet_down_to": 244,
-"captured": "2026-12-05T23:19:27.363967037Z",
-"cap_rank": 7,
+"captured": "2026-12-05T23:31:40.019246971Z",
+"cap_rank": 6,
 "window": "2026-12-07T22:15:00Z..2026-12-08T01:15:00Z",
 "quota": null,
 "alt": true,
@@ -635,7 +592,50 @@
 "price": 250,
 "net": 250,
 "size_label": "",
-"captured": "2026-12-05T23:19:27.363967037Z",
+"captured": "2026-12-05T23:31:40.019246971Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+}
+},
+{
+"bet": "Sam Darnold Over 14.5 rush yds (alt)",
+"pid": "00-0034869",
+"market": "yds_alt",
+"kind": "rush",
+"line": 14.5,
+"team": "SEA",
+"game_id": "2026_13_DAL_SEA",
+"role": "Starter",
+"group": "main",
+"routed": null,
+"stake": 0.25,
+"best": 290,
+"book": "FanDuel",
+"med": 290,
+"nbooks": 2,
+"mkt_p": 0.274,
+"model_p": 0.2741,
+"blend_p": 0.2741,
+"ev": 0.0688,
+"ev_med": 0.0688,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"bet_down_to": 284,
+"captured": "2026-12-05T23:31:40.019246971Z",
+"cap_rank": 7,
+"window": "2026-12-07T22:15:00Z..2026-12-08T01:15:00Z",
+"quota": null,
+"alt": true,
+"listed": [
+"DraftKings",
+"FanDuel"
+],
+"ratio": 1.0,
+"best_venue": {
+"venue": "FanDuel",
+"price": 290,
+"net": 290,
+"size_label": "",
+"captured": "2026-12-05T23:31:40.019246971Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -663,7 +663,7 @@
 "ev_med": 0.0592,
 "rule": null,
 "bet_down_to": 1310,
-"captured": "2026-12-05T23:19:27.518121996Z",
+"captured": "2026-12-05T23:31:40.098229641Z",
 "cap_rank": 8,
 "window": "2026-12-07T22:15:00Z..2026-12-08T01:15:00Z",
 "quota": null,
@@ -675,7 +675,7 @@
 "price": 1400,
 "net": 1400,
 "size_label": "",
-"captured": "2026-12-05T23:19:27.518121996Z",
+"captured": "2026-12-05T23:31:40.098229641Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -703,7 +703,7 @@
 "ev_med": 0.0507,
 "rule": null,
 "bet_down_to": 260,
-"captured": "2026-12-05T23:19:47Z",
+"captured": "2026-12-05T23:32:02Z",
 "cap_rank": 9,
 "window": "2026-12-07T22:15:00Z..2026-12-08T01:15:00Z",
 "quota": null,
@@ -715,15 +715,15 @@
 "price": 265,
 "net": 265,
 "size_label": "$1,151 at the ask",
-"captured": "2026-12-05T23:19:47Z",
+"captured": "2026-12-05T23:32:02Z",
 "fee": "taker 0.07\u00b7P\u00b7(1\u2212P) per contract",
 "fee_confirmed": true
 }
 }
 ],
 "n": 9,
-"seen_at": "2026-12-05T23:18:13Z",
-"kick_min": 2996.8
+"seen_at": "2026-12-05T23:30:40Z",
+"kick_min": 2984.3
 },
 "2026_13_DET_ATL": {
 "game_id": "2026_13_DET_ATL",
@@ -733,7 +733,7 @@
 "rule": "sunday_0923",
 "decision_at": "2026-12-06T17:23:00Z",
 "status": "pending",
-"as_of": "20261205T2318Z",
+"as_of": "20261205T2330Z",
 "edges": [
 {
 "bet": "Beaux Collins Anytime TD",
@@ -758,7 +758,7 @@
 "ev_med": 0.4706,
 "rule": null,
 "bet_down_to": 668,
-"captured": "2026-12-05T23:18:17.700517976Z",
+"captured": "2026-12-05T23:30:42.64132079Z",
 "cap_rank": 5,
 "window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
 "quota": null,
@@ -770,7 +770,7 @@
 "price": 1100,
 "net": 1100,
 "size_label": "",
-"captured": "2026-12-05T23:18:17.700517976Z",
+"captured": "2026-12-05T23:30:42.64132079Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -798,7 +798,7 @@
 "ev_med": 0.3525,
 "rule": null,
 "bet_down_to": 580,
-"captured": "2026-12-05T23:18:17.700517976Z",
+"captured": "2026-12-05T23:30:42.64132079Z",
 "cap_rank": 13,
 "window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
 "quota": null,
@@ -810,15 +810,15 @@
 "price": 900,
 "net": 900,
 "size_label": "",
-"captured": "2026-12-05T23:18:17.700517976Z",
+"captured": "2026-12-05T23:30:42.64132079Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
 }
 ],
 "n": 2,
-"seen_at": "2026-12-05T23:18:13Z",
-"kick_min": 1121.8
+"seen_at": "2026-12-05T23:30:40Z",
+"kick_min": 1109.3
 },
 "2026_13_GB_NO": {
 "game_id": "2026_13_GB_NO",
@@ -828,11 +828,11 @@
 "rule": "sunday_0923",
 "decision_at": "2026-12-06T17:23:00Z",
 "status": "pending",
-"as_of": "20261205T2318Z",
+"as_of": "20261205T2330Z",
 "edges": [],
 "n": 0,
-"seen_at": "2026-12-05T23:18:13Z",
-"kick_min": 1121.8
+"seen_at": "2026-12-05T23:30:40Z",
+"kick_min": 1109.3
 },
 "2026_13_HOU_PIT": {
 "game_id": "2026_13_HOU_PIT",
@@ -842,7 +842,7 @@
 "rule": "final",
 "decision_at": null,
 "status": "pending",
-"as_of": "20261205T2318Z",
+"as_of": "20261205T2330Z",
 "edges": [
 {
 "bet": "Lew Nichols Anytime TD",
@@ -867,7 +867,7 @@
 "ev_med": 0.3491,
 "rule": null,
 "bet_down_to": 4446,
-"captured": "2026-12-05T23:19:16.485827743Z",
+"captured": "2026-12-05T23:31:40.019246971Z",
 "cap_rank": 1,
 "window": "2026-12-06T22:20:00Z..2026-12-07T01:20:00Z",
 "quota": null,
@@ -879,50 +879,7 @@
 "price": 6000,
 "net": 6000,
 "size_label": "",
-"captured": "2026-12-05T23:19:16.485827743Z",
-"fee": "none (vig in the price)",
-"fee_confirmed": true
-}
-},
-{
-"bet": "Roman Wilson Over 14.5 rec yds (alt)",
-"pid": "00-0039739",
-"market": "yds_alt",
-"kind": "rec",
-"line": 14.5,
-"team": "PIT",
-"game_id": "2026_13_HOU_PIT",
-"role": "Bench",
-"group": "bench",
-"routed": null,
-"stake": 0.25,
-"best": 240,
-"book": "FanDuel",
-"med": 240,
-"nbooks": 2,
-"mkt_p": 0.3024,
-"model_p": 0.4595,
-"blend_p": 0.3809,
-"ev": 0.2951,
-"ev_med": 0.2951,
-"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
-"bet_down_to": 176,
-"captured": "2026-12-05T23:19:16.485827743Z",
-"cap_rank": 2,
-"window": "2026-12-06T22:20:00Z..2026-12-07T01:20:00Z",
-"quota": null,
-"alt": true,
-"listed": [
-"DraftKings",
-"FanDuel"
-],
-"ratio": 1.52,
-"best_venue": {
-"venue": "FanDuel",
-"price": 240,
-"net": 240,
-"size_label": "",
-"captured": "2026-12-05T23:19:16.485827743Z",
+"captured": "2026-12-05T23:31:40.019246971Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -944,13 +901,56 @@
 "med": 254,
 "nbooks": 2,
 "mkt_p": 0.2787,
-"model_p": 0.4507,
-"blend_p": 0.3647,
-"ev": 0.2911,
-"ev_med": 0.2911,
+"model_p": 0.4549,
+"blend_p": 0.3668,
+"ev": 0.2984,
+"ev_med": 0.2984,
 "rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
-"bet_down_to": 188,
-"captured": "2026-12-05T23:19:16.484301143Z",
+"bet_down_to": 187,
+"captured": "2026-12-05T23:31:40.098229641Z",
+"cap_rank": 2,
+"window": "2026-12-06T22:20:00Z..2026-12-07T01:20:00Z",
+"quota": null,
+"alt": true,
+"listed": [
+"DraftKings",
+"FanDuel"
+],
+"ratio": 1.63,
+"best_venue": {
+"venue": "DraftKings",
+"price": 254,
+"net": 254,
+"size_label": "",
+"captured": "2026-12-05T23:31:40.098229641Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+}
+},
+{
+"bet": "Roman Wilson Over 14.5 rec yds (alt)",
+"pid": "00-0039739",
+"market": "yds_alt",
+"kind": "rec",
+"line": 14.5,
+"team": "PIT",
+"game_id": "2026_13_HOU_PIT",
+"role": "Bench",
+"group": "bench",
+"routed": null,
+"stake": 0.25,
+"best": 240,
+"book": "FanDuel",
+"med": 240,
+"nbooks": 2,
+"mkt_p": 0.3024,
+"model_p": 0.4576,
+"blend_p": 0.38,
+"ev": 0.2919,
+"ev_med": 0.2919,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"bet_down_to": 177,
+"captured": "2026-12-05T23:31:40.019246971Z",
 "cap_rank": 3,
 "window": "2026-12-06T22:20:00Z..2026-12-07T01:20:00Z",
 "quota": null,
@@ -959,13 +959,13 @@
 "DraftKings",
 "FanDuel"
 ],
-"ratio": 1.62,
+"ratio": 1.51,
 "best_venue": {
-"venue": "DraftKings",
-"price": 254,
-"net": 254,
+"venue": "FanDuel",
+"price": 240,
+"net": 240,
 "size_label": "",
-"captured": "2026-12-05T23:19:16.484301143Z",
+"captured": "2026-12-05T23:31:40.019246971Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -987,13 +987,13 @@
 "med": 290,
 "nbooks": 2,
 "mkt_p": 0.2549,
-"model_p": 0.3954,
-"blend_p": 0.3252,
-"ev": 0.2681,
-"ev_med": 0.2681,
+"model_p": 0.3945,
+"blend_p": 0.3247,
+"ev": 0.2663,
+"ev_med": 0.2663,
 "rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
-"bet_down_to": 223,
-"captured": "2026-12-05T23:19:16.485827743Z",
+"bet_down_to": 224,
+"captured": "2026-12-05T23:31:40.019246971Z",
 "cap_rank": 4,
 "window": "2026-12-06T22:20:00Z..2026-12-07T01:20:00Z",
 "quota": null,
@@ -1008,7 +1008,7 @@
 "price": 290,
 "net": 290,
 "size_label": "",
-"captured": "2026-12-05T23:19:16.485827743Z",
+"captured": "2026-12-05T23:31:40.019246971Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -1030,13 +1030,13 @@
 "med": 280,
 "nbooks": 2,
 "mkt_p": 0.2612,
-"model_p": 0.3767,
-"blend_p": 0.3189,
-"ev": 0.212,
-"ev_med": 0.212,
+"model_p": 0.3752,
+"blend_p": 0.3182,
+"ev": 0.2092,
+"ev_med": 0.2092,
 "rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
 "bet_down_to": 230,
-"captured": "2026-12-05T23:19:16.485827743Z",
+"captured": "2026-12-05T23:31:40.019246971Z",
 "cap_rank": 5,
 "window": "2026-12-06T22:20:00Z..2026-12-07T01:20:00Z",
 "quota": null,
@@ -1051,7 +1051,7 @@
 "price": 280,
 "net": 280,
 "size_label": "",
-"captured": "2026-12-05T23:19:16.485827743Z",
+"captured": "2026-12-05T23:31:40.019246971Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -1073,13 +1073,13 @@
 "med": 250,
 "nbooks": 2,
 "mkt_p": 0.2789,
-"model_p": 0.3982,
-"blend_p": 0.3385,
-"ev": 0.1849,
-"ev_med": 0.1849,
+"model_p": 0.4004,
+"blend_p": 0.3397,
+"ev": 0.1888,
+"ev_med": 0.1888,
 "rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
-"bet_down_to": 211,
-"captured": "2026-12-05T23:19:16.485827743Z",
+"bet_down_to": 210,
+"captured": "2026-12-05T23:31:40.019246971Z",
 "cap_rank": 6,
 "window": "2026-12-06T22:20:00Z..2026-12-07T01:20:00Z",
 "quota": null,
@@ -1088,13 +1088,13 @@
 "DraftKings",
 "FanDuel"
 ],
-"ratio": 1.43,
+"ratio": 1.44,
 "best_venue": {
 "venue": "FanDuel",
 "price": 250,
 "net": 250,
 "size_label": "",
-"captured": "2026-12-05T23:19:16.485827743Z",
+"captured": "2026-12-05T23:31:40.019246971Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -1116,13 +1116,13 @@
 "med": 248,
 "nbooks": 2,
 "mkt_p": 0.2767,
-"model_p": 0.4016,
-"blend_p": 0.3391,
-"ev": 0.1802,
-"ev_med": 0.1802,
+"model_p": 0.4028,
+"blend_p": 0.3397,
+"ev": 0.1823,
+"ev_med": 0.1823,
 "rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
 "bet_down_to": 210,
-"captured": "2026-12-05T23:19:16.484301143Z",
+"captured": "2026-12-05T23:31:40.098229641Z",
 "cap_rank": 7,
 "window": "2026-12-06T22:20:00Z..2026-12-07T01:20:00Z",
 "quota": null,
@@ -1131,13 +1131,13 @@
 "DraftKings",
 "FanDuel"
 ],
-"ratio": 1.45,
+"ratio": 1.46,
 "best_venue": {
 "venue": "DraftKings",
 "price": 248,
 "net": 248,
 "size_label": "",
-"captured": "2026-12-05T23:19:16.484301143Z",
+"captured": "2026-12-05T23:31:40.098229641Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -1159,13 +1159,13 @@
 "med": 295,
 "nbooks": 2,
 "mkt_p": 0.2472,
-"model_p": 0.3444,
-"blend_p": 0.2958,
-"ev": 0.1683,
-"ev_med": 0.1683,
+"model_p": 0.3433,
+"blend_p": 0.2953,
+"ev": 0.1663,
+"ev_med": 0.1663,
 "rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
-"bet_down_to": 255,
-"captured": "2026-12-05T23:19:16.484301143Z",
+"bet_down_to": 256,
+"captured": "2026-12-05T23:31:40.098229641Z",
 "cap_rank": 8,
 "window": "2026-12-06T22:20:00Z..2026-12-07T01:20:00Z",
 "quota": null,
@@ -1180,7 +1180,7 @@
 "price": 295,
 "net": 295,
 "size_label": "",
-"captured": "2026-12-05T23:19:16.484301143Z",
+"captured": "2026-12-05T23:31:40.098229641Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -1202,13 +1202,13 @@
 "med": 265,
 "nbooks": 2,
 "mkt_p": 0.2687,
-"model_p": 0.3619,
-"blend_p": 0.3153,
-"ev": 0.1509,
-"ev_med": 0.1509,
+"model_p": 0.3641,
+"blend_p": 0.3164,
+"ev": 0.1548,
+"ev_med": 0.1548,
 "rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
-"bet_down_to": 234,
-"captured": "2026-12-05T23:19:16.485827743Z",
+"bet_down_to": 232,
+"captured": "2026-12-05T23:31:40.019246971Z",
 "cap_rank": 9,
 "window": "2026-12-06T22:20:00Z..2026-12-07T01:20:00Z",
 "quota": null,
@@ -1217,13 +1217,13 @@
 "DraftKings",
 "FanDuel"
 ],
-"ratio": 1.35,
+"ratio": 1.36,
 "best_venue": {
 "venue": "FanDuel",
 "price": 265,
 "net": 265,
 "size_label": "",
-"captured": "2026-12-05T23:19:16.485827743Z",
+"captured": "2026-12-05T23:31:40.019246971Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -1251,7 +1251,7 @@
 "ev_med": 0.1487,
 "rule": null,
 "bet_down_to": 563,
-"captured": "2026-12-05T23:19:16.484301143Z",
+"captured": "2026-12-05T23:31:40.098229641Z",
 "cap_rank": 10,
 "window": "2026-12-06T22:20:00Z..2026-12-07T01:20:00Z",
 "quota": null,
@@ -1263,7 +1263,7 @@
 "price": 650,
 "net": 650,
 "size_label": "",
-"captured": "2026-12-05T23:19:16.484301143Z",
+"captured": "2026-12-05T23:31:40.098229641Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -1291,7 +1291,7 @@
 "ev_med": 0.1216,
 "rule": null,
 "bet_down_to": 363,
-"captured": "2026-12-05T23:19:16.485827743Z",
+"captured": "2026-12-05T23:31:40.019246971Z",
 "cap_rank": 11,
 "window": "2026-12-06T22:20:00Z..2026-12-07T01:20:00Z",
 "quota": null,
@@ -1303,7 +1303,7 @@
 "price": 400,
 "net": 400,
 "size_label": "",
-"captured": "2026-12-05T23:19:16.485827743Z",
+"captured": "2026-12-05T23:31:40.019246971Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -1331,7 +1331,7 @@
 "ev_med": 0.1116,
 "rule": null,
 "bet_down_to": 916,
-"captured": "2026-12-05T23:19:16.484301143Z",
+"captured": "2026-12-05T23:31:40.098229641Z",
 "cap_rank": 12,
 "window": "2026-12-06T22:20:00Z..2026-12-07T01:20:00Z",
 "quota": null,
@@ -1343,7 +1343,7 @@
 "price": 1000,
 "net": 1000,
 "size_label": "",
-"captured": "2026-12-05T23:19:16.484301143Z",
+"captured": "2026-12-05T23:31:40.098229641Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -1364,26 +1364,26 @@
 "book": "FanDuel",
 "med": 1560,
 "nbooks": 3,
-"mkt_p": 0.0483,
+"mkt_p": 0.0482,
 "model_p": 0.08033333333333334,
-"blend_p": 0.0669,
-"ev": 0.1377,
-"ev_med": 0.1109,
+"blend_p": 0.0668,
+"ev": 0.1354,
+"ev_med": 0.1087,
 "rule": null,
-"bet_down_to": 1470,
-"captured": "2026-12-05T23:19:16.485827743Z",
+"bet_down_to": 1472,
+"captured": "2026-12-05T23:31:40.019246971Z",
 "cap_rank": 13,
 "window": "2026-12-06T22:20:00Z..2026-12-07T01:20:00Z",
 "quota": null,
 "alt": null,
 "listed": null,
-"ratio": 1.66,
+"ratio": 1.67,
 "best_venue": {
 "venue": "FanDuel",
 "price": 1600,
 "net": 1600,
 "size_label": "",
-"captured": "2026-12-05T23:19:16.485827743Z",
+"captured": "2026-12-05T23:31:40.019246971Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -1411,7 +1411,7 @@
 "ev_med": 0.0828,
 "rule": null,
 "bet_down_to": 336,
-"captured": "2026-12-05T23:19:16.484301143Z",
+"captured": "2026-12-05T23:31:40.098229641Z",
 "cap_rank": 14,
 "window": "2026-12-06T22:20:00Z..2026-12-07T01:20:00Z",
 "quota": null,
@@ -1423,7 +1423,7 @@
 "price": 360,
 "net": 360,
 "size_label": "",
-"captured": "2026-12-05T23:19:16.484301143Z",
+"captured": "2026-12-05T23:31:40.098229641Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -1451,7 +1451,7 @@
 "ev_med": 0.0643,
 "rule": null,
 "bet_down_to": 1304,
-"captured": "2026-12-05T23:19:16.484301143Z",
+"captured": "2026-12-05T23:31:40.098229641Z",
 "cap_rank": 15,
 "window": "2026-12-06T22:20:00Z..2026-12-07T01:20:00Z",
 "quota": null,
@@ -1463,15 +1463,15 @@
 "price": 1400,
 "net": 1400,
 "size_label": "",
-"captured": "2026-12-05T23:19:16.484301143Z",
+"captured": "2026-12-05T23:31:40.098229641Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
 }
 ],
 "n": 15,
-"seen_at": "2026-12-05T23:18:13Z",
-"kick_min": 1561.8
+"seen_at": "2026-12-05T23:30:40Z",
+"kick_min": 1549.3
 },
 "2026_13_JAX_CHI": {
 "game_id": "2026_13_JAX_CHI",
@@ -1481,7 +1481,7 @@
 "rule": "sunday_0923",
 "decision_at": "2026-12-06T17:23:00Z",
 "status": "pending",
-"as_of": "20261205T2318Z",
+"as_of": "20261205T2330Z",
 "edges": [
 {
 "bet": "Stephen Carlson Over 14.5 rec yds (alt)",
@@ -1506,7 +1506,7 @@
 "ev_med": 0.4197,
 "rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
 "bet_down_to": 122,
-"captured": "2026-12-05T23:18:06.899229404Z",
+"captured": "2026-12-05T23:30:42.64132079Z",
 "cap_rank": 8,
 "window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
 "quota": null,
@@ -1521,7 +1521,7 @@
 "price": 199,
 "net": 199,
 "size_label": "",
-"captured": "2026-12-05T23:18:06.899229404Z",
+"captured": "2026-12-05T23:30:42.64132079Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -1549,7 +1549,7 @@
 "ev_med": 0.4105,
 "rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
 "bet_down_to": 198,
-"captured": "2026-12-05T23:18:06.899229404Z",
+"captured": "2026-12-05T23:30:42.64132079Z",
 "cap_rank": 9,
 "window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
 "quota": null,
@@ -1564,7 +1564,7 @@
 "price": 299,
 "net": 299,
 "size_label": "",
-"captured": "2026-12-05T23:18:06.899229404Z",
+"captured": "2026-12-05T23:30:42.64132079Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -1592,7 +1592,7 @@
 "ev_med": 0.1526,
 "rule": "main line",
 "bet_down_to": -135,
-"captured": "2026-12-05T23:18:06.899229404Z",
+"captured": "2026-12-05T23:30:42.64132079Z",
 "cap_rank": 16,
 "window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
 "quota": "yard_floor",
@@ -1607,15 +1607,15 @@
 "price": -107,
 "net": -107,
 "size_label": "",
-"captured": "2026-12-05T23:18:06.899229404Z",
+"captured": "2026-12-05T23:30:42.64132079Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
 }
 ],
 "n": 3,
-"seen_at": "2026-12-05T23:18:13Z",
-"kick_min": 1121.8
+"seen_at": "2026-12-05T23:30:40Z",
+"kick_min": 1109.3
 },
 "2026_13_KC_LA": {
 "game_id": "2026_13_KC_LA",
@@ -2261,7 +2261,7 @@
 "rule": "sunday_0923",
 "decision_at": "2026-12-06T17:23:00Z",
 "status": "pending",
-"as_of": "20261205T2318Z",
+"as_of": "20261205T2330Z",
 "edges": [
 {
 "bet": "Charlie Kolar Over 10.5 rec yds",
@@ -2286,7 +2286,7 @@
 "ev_med": 0.1092,
 "rule": "main line",
 "bet_down_to": -123,
-"captured": "2026-12-05T23:18:41.731769404Z",
+"captured": "2026-12-05T23:31:01.124322051Z",
 "cap_rank": 19,
 "window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
 "quota": "yard_floor",
@@ -2301,7 +2301,7 @@
 "price": -107,
 "net": -107,
 "size_label": "",
-"captured": "2026-12-05T23:18:41.731769404Z",
+"captured": "2026-12-05T23:31:01.124322051Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -2329,7 +2329,7 @@
 "ev_med": 0.0877,
 "rule": "main line",
 "bet_down_to": -118,
-"captured": "2026-12-05T23:18:41.731769404Z",
+"captured": "2026-12-05T23:31:01.124322051Z",
 "cap_rank": 21,
 "window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
 "quota": "yard_floor",
@@ -2344,15 +2344,15 @@
 "price": -108,
 "net": -108,
 "size_label": "",
-"captured": "2026-12-05T23:18:41.731769404Z",
+"captured": "2026-12-05T23:31:01.124322051Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
 }
 ],
 "n": 2,
-"seen_at": "2026-12-05T23:18:13Z",
-"kick_min": 1121.8
+"seen_at": "2026-12-05T23:30:40Z",
+"kick_min": 1109.3
 },
 "2026_13_MIA_DEN": {
 "game_id": "2026_13_MIA_DEN",
@@ -2362,7 +2362,7 @@
 "rule": "sunday_0923",
 "decision_at": "2026-12-06T17:23:00Z",
 "status": "pending",
-"as_of": "20261205T2318Z",
+"as_of": "20261205T2330Z",
 "edges": [
 {
 "bet": "Ollie Gordon II Over 69.5 rush yds (alt)",
@@ -2381,13 +2381,13 @@
 "med": 260,
 "nbooks": 2,
 "mkt_p": 0.2665,
-"model_p": 0.4996,
-"blend_p": 0.3831,
-"ev": 0.379,
-"ev_med": 0.379,
+"model_p": 0.5027,
+"blend_p": 0.3846,
+"ev": 0.3846,
+"ev_med": 0.3846,
 "rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
-"bet_down_to": 175,
-"captured": "2026-12-05T23:18:58.825098228Z",
+"bet_down_to": 174,
+"captured": "2026-12-05T23:31:12.235641664Z",
 "cap_rank": 11,
 "window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
 "quota": null,
@@ -2396,13 +2396,13 @@
 "DraftKings",
 "FanDuel"
 ],
-"ratio": 1.87,
+"ratio": 1.89,
 "best_venue": {
 "venue": "FanDuel",
 "price": 260,
 "net": 260,
 "size_label": "",
-"captured": "2026-12-05T23:18:58.825098228Z",
+"captured": "2026-12-05T23:31:12.235641664Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -2424,13 +2424,13 @@
 "med": 293,
 "nbooks": 2,
 "mkt_p": 0.2444,
-"model_p": 0.4361,
-"blend_p": 0.3403,
-"ev": 0.3373,
-"ev_med": 0.3373,
+"model_p": 0.437,
+"blend_p": 0.3407,
+"ev": 0.3389,
+"ev_med": 0.3389,
 "rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
 "bet_down_to": 209,
-"captured": "2026-12-05T23:18:58.82550891Z",
+"captured": "2026-12-05T23:31:12.2334049Z",
 "cap_rank": 15,
 "window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
 "quota": null,
@@ -2439,13 +2439,13 @@
 "DraftKings",
 "FanDuel"
 ],
-"ratio": 1.78,
+"ratio": 1.79,
 "best_venue": {
 "venue": "DraftKings",
 "price": 293,
 "net": 293,
 "size_label": "",
-"captured": "2026-12-05T23:18:58.82550891Z",
+"captured": "2026-12-05T23:31:12.2334049Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -2467,13 +2467,13 @@
 "med": -113,
 "nbooks": 2,
 "mkt_p": 0.5021,
-"model_p": 0.7077,
-"blend_p": 0.6049,
-"ev": 0.1402,
-"ev_med": 0.1402,
+"model_p": 0.7081,
+"blend_p": 0.6051,
+"ev": 0.1406,
+"ev_med": 0.1406,
 "rule": "main line",
-"bet_down_to": -135,
-"captured": "2026-12-05T23:18:58.825098228Z",
+"bet_down_to": -136,
+"captured": "2026-12-05T23:31:12.235641664Z",
 "cap_rank": 17,
 "window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
 "quota": "yard_floor",
@@ -2488,7 +2488,7 @@
 "price": -113,
 "net": -113,
 "size_label": "",
-"captured": "2026-12-05T23:18:58.825098228Z",
+"captured": "2026-12-05T23:31:12.235641664Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -2510,13 +2510,13 @@
 "med": -113,
 "nbooks": 2,
 "mkt_p": 0.5011,
-"model_p": 0.6462,
-"blend_p": 0.5736,
-"ev": 0.0812,
-"ev_med": 0.0812,
+"model_p": 0.6468,
+"blend_p": 0.5739,
+"ev": 0.0818,
+"ev_med": 0.0818,
 "rule": "main line",
 "bet_down_to": -120,
-"captured": "2026-12-05T23:18:58.82550891Z",
+"captured": "2026-12-05T23:31:12.2334049Z",
 "cap_rank": 22,
 "window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
 "quota": "yard_floor",
@@ -2531,7 +2531,7 @@
 "price": -113,
 "net": -113,
 "size_label": "",
-"captured": "2026-12-05T23:18:58.82550891Z",
+"captured": "2026-12-05T23:31:12.2334049Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -2553,13 +2553,13 @@
 "med": -112,
 "nbooks": 2,
 "mkt_p": 0.4984,
-"model_p": 0.6213,
-"blend_p": 0.5598,
-"ev": 0.0642,
-"ev_med": 0.0597,
+"model_p": 0.6183,
+"blend_p": 0.5584,
+"ev": 0.0614,
+"ev_med": 0.0569,
 "rule": "main line",
-"bet_down_to": -114,
-"captured": "2026-12-05T23:18:58.82550891Z",
+"bet_down_to": -113,
+"captured": "2026-12-05T23:31:12.2334049Z",
 "cap_rank": 25,
 "window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
 "quota": "yard_floor",
@@ -2568,21 +2568,21 @@
 "DraftKings",
 "FanDuel"
 ],
-"ratio": 1.25,
+"ratio": 1.24,
 "best_venue": {
 "venue": "DraftKings",
 "price": -111,
 "net": -111,
 "size_label": "",
-"captured": "2026-12-05T23:18:58.82550891Z",
+"captured": "2026-12-05T23:31:12.2334049Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
 }
 ],
 "n": 5,
-"seen_at": "2026-12-05T23:18:13Z",
-"kick_min": 1306.8
+"seen_at": "2026-12-05T23:30:40Z",
+"kick_min": 1294.3
 },
 "2026_13_PHI_ARI": {
 "game_id": "2026_13_PHI_ARI",
@@ -2592,7 +2592,7 @@
 "rule": "sunday_0923",
 "decision_at": "2026-12-06T17:23:00Z",
 "status": "pending",
-"as_of": "20261205T2318Z",
+"as_of": "20261205T2330Z",
 "edges": [
 {
 "bet": "Ke'Shawn Williams Anytime TD",
@@ -2608,36 +2608,36 @@
 "stake": 0.25,
 "best": 2200,
 "book": "FanDuel",
-"med": 2050,
+"med": 2000,
 "nbooks": 2,
-"mkt_p": 0.0411,
-"model_p": 0.15023333333333333,
-"blend_p": 0.0956,
-"ev": 1.1999,
-"ev_med": 1.0564,
+"mkt_p": 0.0422,
+"model_p": 0.14765,
+"blend_p": 0.0949,
+"ev": 1.1836,
+"ev_med": 0.9937,
 "rule": null,
-"bet_down_to": 999,
-"captured": "2026-12-05T23:18:58.825098228Z",
+"bet_down_to": 1007,
+"captured": "2026-12-05T23:31:23.277530108Z",
 "cap_rank": 3,
 "window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
 "quota": null,
 "alt": null,
 "listed": null,
-"ratio": 3.66,
+"ratio": 3.5,
 "best_venue": {
 "venue": "FanDuel",
 "price": 2200,
 "net": 2200,
 "size_label": "",
-"captured": "2026-12-05T23:18:58.825098228Z",
+"captured": "2026-12-05T23:31:23.277530108Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
 }
 ],
 "n": 1,
-"seen_at": "2026-12-05T23:18:13Z",
-"kick_min": 1306.8
+"seen_at": "2026-12-05T23:30:40Z",
+"kick_min": 1294.3
 },
 "2026_13_SF_NYG": {
 "game_id": "2026_13_SF_NYG",
@@ -2647,7 +2647,7 @@
 "rule": "sunday_0923",
 "decision_at": "2026-12-06T17:23:00Z",
 "status": "pending",
-"as_of": "20261205T2318Z",
+"as_of": "20261205T2330Z",
 "edges": [
 {
 "bet": "Jordan James Anytime TD",
@@ -2672,7 +2672,7 @@
 "ev_med": 1.1723,
 "rule": null,
 "bet_down_to": 1351,
-"captured": "2026-12-05T23:18:27.530610238Z",
+"captured": "2026-12-05T23:30:52.57805409Z",
 "cap_rank": 1,
 "window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
 "quota": null,
@@ -2684,7 +2684,7 @@
 "price": 3000,
 "net": 3000,
 "size_label": "",
-"captured": "2026-12-05T23:18:27.530610238Z",
+"captured": "2026-12-05T23:30:52.57805409Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -2712,7 +2712,7 @@
 "ev_med": 0.4549,
 "rule": null,
 "bet_down_to": 2030,
-"captured": "2026-12-05T23:18:17.700517976Z",
+"captured": "2026-12-05T23:30:52.614510906Z",
 "cap_rank": 7,
 "window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
 "quota": null,
@@ -2724,7 +2724,7 @@
 "price": 3000,
 "net": 3000,
 "size_label": "",
-"captured": "2026-12-05T23:18:17.700517976Z",
+"captured": "2026-12-05T23:30:52.614510906Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -2752,7 +2752,7 @@
 "ev_med": 0.1088,
 "rule": "main line",
 "bet_down_to": -126,
-"captured": "2026-12-05T23:18:17.700517976Z",
+"captured": "2026-12-05T23:30:52.614510906Z",
 "cap_rank": 20,
 "window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
 "quota": "yard_floor",
@@ -2767,15 +2767,15 @@
 "price": -112,
 "net": -112,
 "size_label": "",
-"captured": "2026-12-05T23:18:17.700517976Z",
+"captured": "2026-12-05T23:30:52.614510906Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
 }
 ],
 "n": 3,
-"seen_at": "2026-12-05T23:18:13Z",
-"kick_min": 1121.8
+"seen_at": "2026-12-05T23:30:40Z",
+"kick_min": 1109.3
 },
 "2026_13_WAS_TEN": {
 "game_id": "2026_13_WAS_TEN",
@@ -2785,7 +2785,7 @@
 "rule": "sunday_0923",
 "decision_at": "2026-12-06T17:23:00Z",
 "status": "pending",
-"as_of": "20261205T2318Z",
+"as_of": "20261205T2330Z",
 "edges": [
 {
 "bet": "Julius Chestnut Anytime TD",
@@ -2810,7 +2810,7 @@
 "ev_med": 0.3864,
 "rule": null,
 "bet_down_to": 1416,
-"captured": "2026-12-05T23:18:50.135301537Z",
+"captured": "2026-12-05T23:31:01.091340988Z",
 "cap_rank": 10,
 "window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
 "quota": null,
@@ -2822,7 +2822,7 @@
 "price": 2000,
 "net": 2000,
 "size_label": "",
-"captured": "2026-12-05T23:18:50.135301537Z",
+"captured": "2026-12-05T23:31:01.091340988Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
@@ -2850,7 +2850,7 @@
 "ev_med": 0.0716,
 "rule": "main line",
 "bet_down_to": -112,
-"captured": "2026-12-05T23:18:50.135301537Z",
+"captured": "2026-12-05T23:31:01.091340988Z",
 "cap_rank": 23,
 "window": "2026-12-06T15:00:00Z..2026-12-06T21:25:00Z",
 "quota": "yard_floor",
@@ -2865,14 +2865,14 @@
 "price": -106,
 "net": -106,
 "size_label": "",
-"captured": "2026-12-05T23:18:50.135301537Z",
+"captured": "2026-12-05T23:31:01.091340988Z",
 "fee": "none (vig in the price)",
 "fee_confirmed": true
 }
 }
 ],
 "n": 2,
-"seen_at": "2026-12-05T23:18:13Z",
-"kick_min": 1121.8
+"seen_at": "2026-12-05T23:30:40Z",
+"kick_min": 1109.3
 }
 }
