@@ -6814,5 +6814,93 @@
 "ok": true
 }
 ]
+},
+"00-0040648|any": {
+"pid": "00-0040648",
+"bet": "Tory Horton Anytime TD",
+"market": "any",
+"team": "SEA",
+"role": "Bench",
+"kind": null,
+"line": null,
+"flagged": "20261206T2255Z",
+"best": 750,
+"book": "DraftKings",
+"med": 700,
+"mkt_p": 0.116,
+"blend_p": 0.1333,
+"model_p": 0.15063333333333334,
+"ev": 0.1334,
+"ev_med": 0.0667,
+"rule": null,
+"stake": 0.25,
+"ratio": 1.3,
+"bet_down_to": 688,
+"best_venue": {
+"venue": "Polymarket (US)",
+"price": 809,
+"net": 809,
+"size_label": "",
+"captured": "2026-12-06T22:55:15Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "Polymarket (US)",
+"net": 809,
+"ok": true
+},
+{
+"v": "Novig",
+"net": 770,
+"ok": true
+},
+{
+"v": "DraftKings",
+"net": 750,
+"ok": true
+},
+{
+"v": "Kalshi",
+"net": 727,
+"ok": true
+},
+{
+"v": "ProphetX",
+"net": 715,
+"ok": true
+},
+{
+"v": "BetMGM",
+"net": 700,
+"ok": true
+},
+{
+"v": "Fanatics",
+"net": 700,
+"ok": true
+},
+{
+"v": "Caesars",
+"net": 650,
+"ok": true
+},
+{
+"v": "FanDuel",
+"net": 650,
+"ok": true
+},
+{
+"v": "Polymarket",
+"net": 585,
+"ok": true
+},
+{
+"v": "BetRivers",
+"net": 575,
+"ok": true
+}
+]
 }
 }
