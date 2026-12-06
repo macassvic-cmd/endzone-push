@@ -2602,5 +2602,173 @@
 "ud_price": -112.0,
 "flagged": "20261206T0418Z",
 "kick_utc": "2026-12-06T18:00Z"
+},
+"00-0040667|Receiving Yards|74.5|lower": {
+"pid": "00-0040667",
+"name": "Matthew Golden",
+"team": "GB",
+"bet": "Matthew Golden Receiving Yards lower 74.5",
+"market": "yds",
+"kind": "rec",
+"stat": "Receiving Yards",
+"line": 74.5,
+"side": "lower",
+"blend": 0.6182,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.0408,
+"3-pick": 0.0679,
+"5-pick flex": 0.0902
+},
+"margin": 0.0679,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -112.0,
+"flagged": "20261206T1500Z",
+"kick_utc": "2026-12-06T18:00Z"
+},
+"00-0040648|Receiving Yards|3.5|higher": {
+"pid": "00-0040648",
+"name": "Tory Horton",
+"team": "SEA",
+"bet": "Tory Horton Receiving Yards higher 3.5",
+"market": "yds",
+"kind": "rec",
+"stat": "Receiving Yards",
+"line": 3.5,
+"side": "higher",
+"blend": 0.5816,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.0042,
+"3-pick": 0.0313,
+"5-pick flex": 0.0536
+},
+"margin": 0.0313,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -112.0,
+"flagged": "20261206T1500Z",
+"kick_utc": "2026-12-08T01:15Z"
+},
+"00-0039746|Rush Yards|19.5|lower": {
+"pid": "00-0039746",
+"name": "Will Shipley",
+"team": "PHI",
+"bet": "Will Shipley Rush Yards lower 19.5",
+"market": "yds",
+"kind": "rush",
+"stat": "Rush Yards",
+"line": 19.5,
+"side": "lower",
+"blend": 0.6199,
+"breakeven": {
+"2-pick": 0.6155,
+"3-pick": 0.5743,
+"5-pick flex": 0.5477
+},
+"margins": {
+"2-pick": 0.0044,
+"3-pick": 0.0456,
+"5-pick flex": 0.0722
+},
+"margin": 0.0456,
+"ref": "3-pick",
+"mult": 0.88,
+"ud_price": -137.0,
+"flagged": "20261206T1500Z",
+"kick_utc": "2026-12-06T21:05Z"
+},
+"00-0036415|Receiving Yards|7.5|higher": {
+"pid": "00-0036415",
+"name": "Van Jefferson",
+"team": "WAS",
+"bet": "Van Jefferson Receiving Yards higher 7.5",
+"market": "yds",
+"kind": "rec",
+"stat": "Receiving Yards",
+"line": 7.5,
+"side": "higher",
+"blend": 0.6192,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.0418,
+"3-pick": 0.0689,
+"5-pick flex": 0.0912
+},
+"margin": 0.0689,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -112.0,
+"flagged": "20261206T1500Z",
+"kick_utc": "2026-12-06T18:00Z"
+},
+"00-0041037|Anytime TD|0.5|lower": {
+"pid": "00-0041037",
+"name": "Denzel Boston",
+"team": "CLE",
+"bet": "Denzel Boston Anytime TD lower 0.5",
+"market": "any",
+"kind": null,
+"stat": "Anytime TD",
+"line": 0.5,
+"side": "lower",
+"blend": 0.768,
+"breakeven": {
+"2-pick": 0.7454,
+"3-pick": 0.6525,
+"5-pick flex": 0.6109
+},
+"margins": {
+"2-pick": 0.0226,
+"3-pick": 0.1155,
+"5-pick flex": 0.1571
+},
+"margin": 0.1155,
+"ref": "3-pick",
+"mult": 0.6,
+"ud_price": -500.0,
+"flagged": "20261206T1500Z",
+"kick_utc": "2026-12-06T18:00Z"
+},
+"00-0041496|Receiving Yards|17.5|higher": {
+"pid": "00-0041496",
+"name": "Jonah Coleman",
+"team": "DEN",
+"bet": "Jonah Coleman Receiving Yards higher 17.5",
+"market": "yds",
+"kind": "rec",
+"stat": "Receiving Yards",
+"line": 17.5,
+"side": "higher",
+"blend": 0.5952,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.0178,
+"3-pick": 0.0449,
+"5-pick flex": 0.0672
+},
+"margin": 0.0449,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -114.0,
+"flagged": "20261206T1500Z",
+"kick_utc": "2026-12-06T21:05Z"
 }
 }
