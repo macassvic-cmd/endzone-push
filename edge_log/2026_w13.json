@@ -7041,5 +7041,53 @@
 "ok": true
 }
 ]
+},
+"00-0038797|first": {
+"pid": "00-0038797",
+"bet": "Emanuel Wilson First TD",
+"market": "first",
+"team": "SEA",
+"role": "Bench",
+"kind": null,
+"line": null,
+"flagged": "20261206T2340Z",
+"best": 2000,
+"book": "DraftKings",
+"med": 1800,
+"mkt_p": 0.042,
+"blend_p": 0.0555,
+"model_p": 0.07088333333333334,
+"ev": 0.1654,
+"ev_med": 0.0544,
+"rule": null,
+"stake": 0.25,
+"ratio": 1.69,
+"bet_down_to": 1792,
+"best_venue": {
+"venue": "DraftKings",
+"price": 2000,
+"net": 2000,
+"size_label": "",
+"captured": "2026-12-06T23:40:45.10003327Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "DraftKings",
+"net": 2000,
+"ok": true
+},
+{
+"v": "FanDuel",
+"net": 1600,
+"ok": true
+},
+{
+"v": "Kalshi",
+"net": 2393,
+"ok": false
+}
+]
 }
 }
