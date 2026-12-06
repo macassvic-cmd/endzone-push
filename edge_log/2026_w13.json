@@ -6902,5 +6902,144 @@
 "ok": true
 }
 ]
+},
+"00-0038618|any": {
+"pid": "00-0038618",
+"bet": "Xavier Hutchinson Anytime TD",
+"market": "any",
+"team": "HOU",
+"role": "Starter",
+"kind": null,
+"line": null,
+"flagged": "20261206T2329Z",
+"best": 519,
+"book": "Kalshi",
+"med": 490,
+"mkt_p": 0.1674,
+"blend_p": 0.1798,
+"model_p": 0.19228333333333333,
+"ev": 0.1131,
+"ev_med": 0.0609,
+"rule": null,
+"stake": 1.0,
+"ratio": 1.15,
+"bet_down_to": 484,
+"best_venue": {
+"venue": "Kalshi",
+"price": 519,
+"net": 519,
+"size_label": "$8,309 at the ask",
+"captured": "2026-12-06T23:30:07Z",
+"fee": "taker 0.07\u00b7P\u00b7(1\u2212P) per contract",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "Kalshi",
+"net": 519,
+"ok": true
+},
+{
+"v": "FanDuel",
+"net": 490,
+"ok": true
+},
+{
+"v": "DraftKings",
+"net": 475,
+"ok": true
+}
+]
+},
+"00-0036997|first": {
+"pid": "00-0036997",
+"bet": "Javonte Williams First TD",
+"market": "first",
+"team": "DAL",
+"role": "Starter",
+"kind": null,
+"line": null,
+"flagged": "20261206T2329Z",
+"best": 561,
+"book": "Kalshi",
+"med": 550,
+"mkt_p": 0.1213,
+"blend_p": 0.1657,
+"model_p": 0.11623333333333333,
+"ev": 0.0953,
+"ev_med": 0.077,
+"rule": null,
+"stake": 1.0,
+"ratio": 0.96,
+"bet_down_to": 534,
+"best_venue": {
+"venue": "Kalshi",
+"price": 561,
+"net": 561,
+"size_label": "$9,029 at the ask",
+"captured": "2026-12-06T23:30:07Z",
+"fee": "taker 0.07\u00b7P\u00b7(1\u2212P) per contract",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "Kalshi",
+"net": 561,
+"ok": true
+},
+{
+"v": "DraftKings",
+"net": 550,
+"ok": true
+},
+{
+"v": "FanDuel",
+"net": 550,
+"ok": true
+}
+]
+},
+"00-0038797|yds|rush|19.5": {
+"pid": "00-0038797",
+"bet": "Emanuel Wilson Over 19.5 rush yds",
+"market": "yds",
+"team": "SEA",
+"role": "Bench",
+"kind": "rush",
+"line": 19.5,
+"flagged": "20261206T2329Z",
+"best": -110,
+"book": "DraftKings",
+"med": -112,
+"mkt_p": 0.4979,
+"blend_p": 0.5674,
+"model_p": 0.6369,
+"ev": 0.0832,
+"ev_med": 0.074,
+"rule": "main line",
+"stake": 0.25,
+"ratio": 1.28,
+"bet_down_to": -117,
+"best_venue": {
+"venue": "DraftKings",
+"price": -110,
+"net": -110,
+"size_label": "",
+"captured": "2026-12-06T23:29:53.529840132Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "DraftKings",
+"net": -110,
+"ok": true
+},
+{
+"v": "FanDuel",
+"net": -114,
+"ok": true
+}
+]
 }
 }

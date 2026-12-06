@@ -45806,5 +45806,115 @@
 "price"
 ],
 "flagged": "20261206T1600Z"
+},
+"00-0033077|pass|349.5": {
+"bet": "Dak Prescott Over 349.5 pass yds (alt)",
+"pid": "00-0033077",
+"market": "yds_alt",
+"kind": "pass",
+"line": 349.5,
+"team": "DAL",
+"model_p": 0.1201,
+"mkt_p": 0.1167,
+"blend_p": 0.1184,
+"best": 790,
+"book": "DraftKings",
+"ev": 0.0539,
+"med": 790,
+"ev_med": 0.0539,
+"nbooks": 2,
+"curve_rungs": 33,
+"games": 25,
+"w": 0.5,
+"role": "Starter",
+"kalshi": null,
+"kalshi_liquid": false,
+"alt": true,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"listed": [
+"DraftKings",
+"FanDuel"
+],
+"listed_p": 0.1063,
+"captured": "2026-12-06T23:29:53.529840132Z",
+"kick_utc": "2026-12-08T01:15Z",
+"stake": 0.25,
+"reasons": [
+"price"
+],
+"flagged": "20261206T2330Z"
+},
+"00-0033077|pass|369.5": {
+"bet": "Dak Prescott Over 369.5 pass yds (alt)",
+"pid": "00-0033077",
+"market": "yds_alt",
+"kind": "pass",
+"line": 369.5,
+"team": "DAL",
+"model_p": 0.0863,
+"mkt_p": 0.0786,
+"blend_p": 0.0825,
+"best": 1220,
+"book": "DraftKings",
+"ev": 0.0886,
+"med": 1220,
+"ev_med": 0.0886,
+"nbooks": 2,
+"curve_rungs": 33,
+"games": 25,
+"w": 0.5,
+"role": "Starter",
+"kalshi": null,
+"kalshi_liquid": false,
+"alt": true,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"listed": [
+"DraftKings"
+],
+"listed_p": 0.0717,
+"captured": "2026-12-06T23:29:53.529840132Z",
+"kick_utc": "2026-12-08T01:15Z",
+"stake": 0.25,
+"reasons": [
+"price"
+],
+"flagged": "20261206T2330Z"
+},
+"00-0033077|pass|399.5": {
+"bet": "Dak Prescott Over 399.5 pass yds (alt)",
+"pid": "00-0033077",
+"market": "yds_alt",
+"kind": "pass",
+"line": 399.5,
+"team": "DAL",
+"model_p": 0.0509,
+"mkt_p": 0.0517,
+"blend_p": 0.0513,
+"best": 2000,
+"book": "DraftKings",
+"ev": 0.0776,
+"med": 2000,
+"ev_med": 0.0776,
+"nbooks": 2,
+"curve_rungs": 33,
+"games": 25,
+"w": 0.5,
+"role": "Starter",
+"kalshi": null,
+"kalshi_liquid": false,
+"alt": true,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"listed": [
+"DraftKings",
+"FanDuel"
+],
+"listed_p": 0.0451,
+"captured": "2026-12-06T23:29:53.529840132Z",
+"kick_utc": "2026-12-08T01:15Z",
+"stake": 0.25,
+"reasons": [
+"price"
+],
+"flagged": "20261206T2330Z"
 }
 }

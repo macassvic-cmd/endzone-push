@@ -1523,5 +1523,46 @@
 "pass-yds hidden"
 ],
 "flagged": "20261205T2318Z"
+},
+"00-0039163|yds_alt|pass|249.5": {
+"bet": "C.J. Stroud Over 249.5 pass yds (alt)",
+"pid": "00-0039163",
+"market": "yds_alt",
+"kind": "pass",
+"line": 249.5,
+"team": "HOU",
+"model_p": 0.4891,
+"mkt_p": 0.3333,
+"blend_p": 0.4112,
+"best": 194,
+"book": "FanDuel",
+"ev": 0.2089,
+"med": 194,
+"ev_med": 0.2089,
+"nbooks": 2,
+"curve_rungs": 31,
+"games": 24,
+"w": 0.5,
+"role": "Starter",
+"kalshi": null,
+"kalshi_liquid": false,
+"alt": true,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"listed": [
+"DraftKings",
+"FanDuel"
+],
+"listed_p": 0.3199,
+"captured": "2026-12-06T23:29:47.605459785Z",
+"kick_utc": "2026-12-07T01:20Z",
+"stake": 0.25,
+"group": "main",
+"routed": null,
+"ratio": 1.47,
+"bet_down_to": 156,
+"reasons": [
+"pass-yds hidden"
+],
+"flagged": "20261206T2329Z"
 }
 }
