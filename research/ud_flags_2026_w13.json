@@ -2546,5 +2546,61 @@
 "ud_price": -112.0,
 "flagged": "20261205T2249Z",
 "kick_utc": "2026-12-06T18:00Z"
+},
+"00-0037248|Rush Yards|89.5|lower": {
+"pid": "00-0037248",
+"name": "James Cook III",
+"team": "BUF",
+"bet": "James Cook III Rush Yards lower 89.5",
+"market": "yds",
+"kind": "rush",
+"stat": "Rush Yards",
+"line": 89.5,
+"side": "lower",
+"blend": 0.5813,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.0039,
+"3-pick": 0.031,
+"5-pick flex": 0.0533
+},
+"margin": 0.031,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -112.0,
+"flagged": "20261206T0418Z",
+"kick_utc": "2026-12-06T21:25Z"
+},
+"00-0035250|Receiving Yards|13.5|lower": {
+"pid": "00-0035250",
+"name": "Devin Singletary",
+"team": "NYG",
+"bet": "Devin Singletary Receiving Yards lower 13.5",
+"market": "yds",
+"kind": "rec",
+"stat": "Receiving Yards",
+"line": 13.5,
+"side": "lower",
+"blend": 0.5813,
+"breakeven": {
+"2-pick": 0.5774,
+"3-pick": 0.5503,
+"5-pick flex": 0.528
+},
+"margins": {
+"2-pick": 0.0039,
+"3-pick": 0.031,
+"5-pick flex": 0.0533
+},
+"margin": 0.031,
+"ref": "3-pick",
+"mult": 1.0,
+"ud_price": -112.0,
+"flagged": "20261206T0418Z",
+"kick_utc": "2026-12-06T18:00Z"
 }
 }

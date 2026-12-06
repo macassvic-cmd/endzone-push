@@ -5948,5 +5948,101 @@
 "ok": true
 }
 ]
+},
+"00-0041438|yds|rec|52.5": {
+"pid": "00-0041438",
+"bet": "Carnell Tate Over 52.5 rec yds",
+"market": "yds",
+"team": "TEN",
+"role": "Starter",
+"kind": "rec",
+"line": 52.5,
+"flagged": "20261206T0418Z",
+"best": -113,
+"book": "FanDuel",
+"med": -114,
+"mkt_p": 0.5,
+"blend_p": 0.5748,
+"model_p": 0.6495,
+"ev": 0.0834,
+"ev_med": 0.0789,
+"rule": "main line",
+"stake": 1.0,
+"ratio": 1.3,
+"bet_down_to": -120,
+"best_venue": {
+"venue": "FanDuel",
+"price": -113,
+"net": -113,
+"size_label": "",
+"captured": "2026-12-06T04:18:08Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "FanDuel",
+"net": -113,
+"ok": true
+},
+{
+"v": "BetMGM",
+"net": -115,
+"ok": true
+}
+]
+},
+"00-0036554|yds|rec|79.5": {
+"pid": "00-0036554",
+"bet": "Nico Collins Over 79.5 rec yds (alt)",
+"market": "yds_alt",
+"team": "HOU",
+"role": "Starter",
+"kind": "rec",
+"line": 79.5,
+"flagged": "20261206T0418Z",
+"best": 225,
+"book": "DraftKings",
+"med": 225,
+"mkt_p": 0.306,
+"blend_p": 0.3249,
+"model_p": 0.3437,
+"ev": 0.0558,
+"ev_med": 0.0558,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"stake": 0.25,
+"ratio": 1.12,
+"bet_down_to": 224,
+"best_venue": {
+"venue": "DraftKings",
+"price": 225,
+"net": 225,
+"size_label": "",
+"captured": "2026-12-06T04:17:06Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "DraftKings",
+"net": 225,
+"ok": true
+},
+{
+"v": "BetRivers",
+"net": 210,
+"ok": true
+},
+{
+"v": "FanDuel",
+"net": 205,
+"ok": true
+},
+{
+"v": "Caesars",
+"net": 190,
+"ok": true
+}
+]
 }
 }
