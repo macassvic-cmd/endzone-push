@@ -45952,5 +45952,115 @@
 "price"
 ],
 "flagged": "20261206T2341Z"
+},
+"00-0041489|rec|74.5": {
+"bet": "Germie Bernard Over 74.5 rec yds (alt)",
+"pid": "00-0041489",
+"market": "yds_alt",
+"kind": "rec",
+"line": 74.5,
+"team": "PIT",
+"model_p": 0.1125,
+"mkt_p": 0.0795,
+"blend_p": 0.096,
+"best": 1050,
+"book": "BetMGM",
+"ev": 0.1038,
+"med": 1050,
+"ev_med": 0.1038,
+"nbooks": 5,
+"curve_rungs": 17,
+"games": 10,
+"w": 0.5,
+"role": "Starter",
+"kalshi": null,
+"kalshi_liquid": false,
+"alt": true,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"listed": [
+"BetMGM"
+],
+"listed_p": 0.0813,
+"captured": "2026-12-06T22:19:21Z",
+"kick_utc": "2026-12-07T01:20Z",
+"stake": 0.25,
+"reasons": [
+"price"
+],
+"flagged": "20261206T2220Z"
+},
+"00-0036139|rush|99.5": {
+"bet": "Rico Dowdle Over 99.5 rush yds (alt)",
+"pid": "00-0036139",
+"market": "yds_alt",
+"kind": "rush",
+"line": 99.5,
+"team": "PIT",
+"model_p": 0.0302,
+"mkt_p": 0.0553,
+"blend_p": 0.0427,
+"best": 2400,
+"book": "DraftKings",
+"ev": 0.0685,
+"med": 2400,
+"ev_med": 0.0685,
+"nbooks": 6,
+"curve_rungs": 18,
+"games": 25,
+"w": 0.5,
+"role": "Rotational",
+"kalshi": null,
+"kalshi_liquid": false,
+"alt": true,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"listed": [
+"BetMGM",
+"DraftKings",
+"FanDuel"
+],
+"listed_p": 0.0379,
+"captured": "2026-12-07T00:48:54Z",
+"kick_utc": "2026-12-07T01:20Z",
+"stake": 0.25,
+"reasons": [
+"price"
+],
+"flagged": "20261207T0050Z"
+},
+"00-0035685|rush|119.5": {
+"bet": "David Montgomery Over 119.5 rush yds (alt)",
+"pid": "00-0035685",
+"market": "yds_alt",
+"kind": "rush",
+"line": 119.5,
+"team": "HOU",
+"model_p": 0.019,
+"mkt_p": 0.0364,
+"blend_p": 0.0277,
+"best": 3700,
+"book": "DraftKings",
+"ev": 0.0526,
+"med": 3700,
+"ev_med": 0.0526,
+"nbooks": 5,
+"curve_rungs": 17,
+"games": 24,
+"w": 0.5,
+"role": "Starter",
+"kalshi": null,
+"kalshi_liquid": false,
+"alt": true,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"listed": [
+"DraftKings"
+],
+"listed_p": 0.0249,
+"captured": "2026-12-07T00:48:54Z",
+"kick_utc": "2026-12-07T01:20Z",
+"stake": 0.25,
+"reasons": [
+"price"
+],
+"flagged": "20261207T0050Z"
 }
 }
