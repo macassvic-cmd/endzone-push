@@ -7089,5 +7089,48 @@
 "ok": false
 }
 ]
+},
+"00-0040648|yds|rec|19.5": {
+"pid": "00-0040648",
+"bet": "Tory Horton Over 19.5 rec yds (alt)",
+"market": "yds_alt",
+"team": "SEA",
+"role": "Bench",
+"kind": "rec",
+"line": 19.5,
+"flagged": "20261207T1653Z",
+"best": 245,
+"book": "DraftKings",
+"med": 245,
+"mkt_p": 0.2758,
+"blend_p": 0.3081,
+"model_p": 0.3404,
+"ev": 0.063,
+"ev_med": 0.063,
+"rule": "alt rung v2: curve-judged, price < +300, model <= 2x curve",
+"stake": 0.25,
+"ratio": 1.23,
+"bet_down_to": 241,
+"best_venue": {
+"venue": "DraftKings",
+"price": 245,
+"net": 245,
+"size_label": "",
+"captured": "2026-12-07T16:53:21.345607637Z",
+"fee": "none (vig in the price)",
+"fee_confirmed": true
+},
+"venues": [
+{
+"v": "DraftKings",
+"net": 245,
+"ok": true
+},
+{
+"v": "FanDuel",
+"net": 240,
+"ok": true
+}
+]
 }
 }
