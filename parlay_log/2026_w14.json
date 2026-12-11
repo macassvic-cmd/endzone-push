@@ -1,0 +1,348 @@
+{
+"likely": {
+"flagged": "20261209T0119Z",
+"parlays": [
+{
+"mode": "likely",
+"legs": [
+{
+"pid": "00-0039139",
+"name": "Jahmyr Gibbs",
+"team": "DET",
+"game_id": "2026_14_TEN_DET",
+"prob": 0.38,
+"model_p": 0.38,
+"mkt_p": 0.3747,
+"price": 105,
+"book": "Fanatics",
+"dec": 2.05,
+"ev": -0.221,
+"fair": 163
+},
+{
+"pid": "00-0036555",
+"name": "Chuba Hubbard",
+"team": "CAR",
+"game_id": "2026_14_NO_CAR",
+"prob": 0.2213,
+"model_p": 0.2213,
+"mkt_p": 0.2248,
+"price": 245,
+"book": "DraftKings",
+"dec": 3.45,
+"ev": -0.2365,
+"fair": 352
+}
+],
+"n": 2,
+"prob": 0.08409,
+"fair": 1089,
+"offered": 607,
+"dec": 7.07,
+"ev": -0.4052,
+"stake": 0.0,
+"hits_every": 12,
+"paper": true
+},
+{
+"mode": "likely",
+"legs": [
+{
+"pid": "00-0039139",
+"name": "Jahmyr Gibbs",
+"team": "DET",
+"game_id": "2026_14_TEN_DET",
+"prob": 0.38,
+"model_p": 0.38,
+"mkt_p": 0.3747,
+"price": 105,
+"book": "Fanatics",
+"dec": 2.05,
+"ev": -0.221,
+"fair": 163
+},
+{
+"pid": "00-0033280",
+"name": "Christian McCaffrey",
+"team": "SF",
+"game_id": "2026_14_LA_SF",
+"prob": 0.2173,
+"model_p": 0.2173,
+"mkt_p": 0.1876,
+"price": 330,
+"book": "FanDuel",
+"dec": 4.3,
+"ev": -0.0656,
+"fair": 360
+}
+],
+"n": 2,
+"prob": 0.08257,
+"fair": 1111,
+"offered": 782,
+"dec": 8.81,
+"ev": -0.2721,
+"stake": 0.0,
+"hits_every": 12,
+"paper": true
+},
+{
+"mode": "likely",
+"legs": [
+{
+"pid": "00-0039139",
+"name": "Jahmyr Gibbs",
+"team": "DET",
+"game_id": "2026_14_TEN_DET",
+"prob": 0.38,
+"model_p": 0.38,
+"mkt_p": 0.3747,
+"price": 105,
+"book": "Fanatics",
+"dec": 2.05,
+"ev": -0.221,
+"fair": 163
+},
+{
+"pid": "00-0036275",
+"name": "D'Andre Swift",
+"team": "CHI",
+"game_id": "2026_14_CHI_MIA",
+"prob": 0.1957,
+"model_p": 0.1957,
+"mkt_p": 0.1867,
+"price": 310,
+"book": "Fanatics",
+"dec": 4.1,
+"ev": -0.1976,
+"fair": 411
+}
+],
+"n": 2,
+"prob": 0.07437,
+"fair": 1245,
+"offered": 740,
+"dec": 8.4,
+"ev": -0.375,
+"stake": 0.0,
+"hits_every": 13,
+"paper": true
+}
+]
+},
+"value": {
+"flagged": "20261209T0119Z",
+"parlays": [
+{
+"mode": "value",
+"legs": [
+{
+"pid": "00-0039923",
+"name": "J.J. McCarthy",
+"team": "NYG",
+"game_id": "2026_14_NYG_SEA",
+"prob": 0.0088,
+"model_p": 0.0102,
+"mkt_p": 0.0075,
+"price": 25000,
+"book": "Fanatics",
+"dec": 251.0,
+"ev": 1.2088,
+"fair": 11264
+},
+{
+"pid": "00-0035689",
+"name": "Dawson Knox",
+"team": "BUF",
+"game_id": "2026_14_BUF_GB",
+"prob": 0.0172,
+"model_p": 0.0244,
+"mkt_p": 0.0099,
+"price": 9000,
+"book": "Fanatics",
+"dec": 91.0,
+"ev": 0.5652,
+"fair": 5714
+},
+{
+"pid": "00-0036407",
+"name": "Jerry Jeudy",
+"team": "CLE",
+"game_id": "2026_14_ATL_CLE",
+"prob": 0.017,
+"model_p": 0.0247,
+"mkt_p": 0.0092,
+"price": 9000,
+"book": "Fanatics",
+"dec": 91.0,
+"ev": 0.547,
+"fair": 5782
+},
+{
+"pid": "00-0041013",
+"name": "Emmett Johnson",
+"team": "KC",
+"game_id": "2026_14_KC_CIN",
+"prob": 0.027,
+"model_p": 0.0318,
+"mkt_p": 0.0222,
+"price": 5500,
+"book": "FanDuel",
+"dec": 56.0,
+"ev": 0.512,
+"fair": 3604
+}
+],
+"n": 4,
+"prob": 0.0,
+"fair": 1439382324,
+"offered": 11639773500,
+"dec": 116397736.0,
+"ev": 7.0866,
+"stake": 0.0,
+"hits_every": 14393824,
+"paper": true
+},
+{
+"mode": "value",
+"legs": [
+{
+"pid": "00-0039923",
+"name": "J.J. McCarthy",
+"team": "NYG",
+"game_id": "2026_14_NYG_SEA",
+"prob": 0.0088,
+"model_p": 0.0102,
+"mkt_p": 0.0075,
+"price": 25000,
+"book": "Fanatics",
+"dec": 251.0,
+"ev": 1.2088,
+"fair": 11264
+},
+{
+"pid": "00-0035689",
+"name": "Dawson Knox",
+"team": "BUF",
+"game_id": "2026_14_BUF_GB",
+"prob": 0.0172,
+"model_p": 0.0244,
+"mkt_p": 0.0099,
+"price": 9000,
+"book": "Fanatics",
+"dec": 91.0,
+"ev": 0.5652,
+"fair": 5714
+},
+{
+"pid": "00-0036407",
+"name": "Jerry Jeudy",
+"team": "CLE",
+"game_id": "2026_14_ATL_CLE",
+"prob": 0.017,
+"model_p": 0.0247,
+"mkt_p": 0.0092,
+"price": 9000,
+"book": "Fanatics",
+"dec": 91.0,
+"ev": 0.547,
+"fair": 5782
+},
+{
+"pid": "00-0036442",
+"name": "Joe Burrow",
+"team": "CIN",
+"game_id": "2026_14_KC_CIN",
+"prob": 0.01,
+"model_p": 0.0118,
+"mkt_p": 0.0081,
+"price": 15000,
+"book": "Fanatics",
+"dec": 151.0,
+"ev": 0.51,
+"fair": 9900
+}
+],
+"n": 4,
+"prob": 0.0,
+"fair": 3886332446,
+"offered": 31385818000,
+"dec": 313858181.0,
+"ev": 7.0759,
+"stake": 0.0,
+"hits_every": 38863325,
+"paper": true
+},
+{
+"mode": "value",
+"legs": [
+{
+"pid": "00-0039923",
+"name": "J.J. McCarthy",
+"team": "NYG",
+"game_id": "2026_14_NYG_SEA",
+"prob": 0.0088,
+"model_p": 0.0102,
+"mkt_p": 0.0075,
+"price": 25000,
+"book": "Fanatics",
+"dec": 251.0,
+"ev": 1.2088,
+"fair": 11264
+},
+{
+"pid": "00-0035689",
+"name": "Dawson Knox",
+"team": "BUF",
+"game_id": "2026_14_BUF_GB",
+"prob": 0.0172,
+"model_p": 0.0244,
+"mkt_p": 0.0099,
+"price": 9000,
+"book": "Fanatics",
+"dec": 91.0,
+"ev": 0.5652,
+"fair": 5714
+},
+{
+"pid": "00-0036407",
+"name": "Jerry Jeudy",
+"team": "CLE",
+"game_id": "2026_14_ATL_CLE",
+"prob": 0.017,
+"model_p": 0.0247,
+"mkt_p": 0.0092,
+"price": 9000,
+"book": "Fanatics",
+"dec": 91.0,
+"ev": 0.547,
+"fair": 5782
+},
+{
+"pid": "00-0036894",
+"name": "Pat Freiermuth",
+"team": "PIT",
+"game_id": "2026_14_PIT_JAX",
+"prob": 0.0175,
+"model_p": 0.0211,
+"mkt_p": 0.0139,
+"price": 8000,
+"book": "Fanatics",
+"dec": 81.0,
+"ev": 0.4175,
+"fair": 5614
+}
+],
+"n": 4,
+"prob": 0.0,
+"fair": 2220761355,
+"offered": 16836101000,
+"dec": 168361011.0,
+"ev": 6.5812,
+"stake": 0.0,
+"hits_every": 22207615,
+"paper": true
+}
+]
+}
+}

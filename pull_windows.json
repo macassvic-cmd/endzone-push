@@ -1,0 +1,97 @@
+{
+ "season": 2026,
+ "week": 14,
+ "lead_h": 3.0,
+ "step_min": 10,
+ "max_job_min": 340,
+ "odds_api_credits": 5744,
+ "early": {
+  "slots": 28,
+  "credits": 3416
+ },
+ "scheduled": {
+  "pulls": 4,
+  "credits": 488
+ },
+ "pickem": {
+  "credits": 105
+ },
+ "exchange": {
+  "markets_per_game": 6,
+  "credits": 450,
+  "note": "us_ex (Novig, ProphetX, Polymarket, Kalshi): games with an edge, 4 scheduled pulls + 1 final pre-kickoff pull per game; <= 6 credits per game per pull"
+ },
+ "credits_note": "2 for lines + 8 markets per game not yet kicked off, per pull (PROPS_SOURCE=oddsapi, region us)",
+ "generated": "2026-12-11T10:09:08Z",
+ "clusters": [
+  {
+   "start": "2026-12-10T22:15:00Z",
+   "end": "2026-12-11T01:15:00Z",
+   "minutes": 180,
+   "pulls": 19,
+   "chained": false,
+   "odds_api_credits": 2310,
+   "kickoffs": [
+    "2026-12-11T01:15Z"
+   ],
+   "games": [
+    "MIN@NE"
+   ]
+  },
+  {
+   "start": "2026-12-13T15:00:00Z",
+   "end": "2026-12-13T21:25:00Z",
+   "minutes": 385,
+   "pulls": 39,
+   "chained": true,
+   "odds_api_credits": 2918,
+   "kickoffs": [
+    "2026-12-13T18:00Z",
+    "2026-12-13T21:05Z",
+    "2026-12-13T21:25Z"
+   ],
+   "games": [
+    "TB@BAL",
+    "NO@CAR",
+    "ATL@CLE",
+    "TEN@DET",
+    "CHI@MIA",
+    "DEN@NYJ",
+    "IND@PHI",
+    "HOU@WAS",
+    "LAC@LV",
+    "KC@CIN",
+    "NYG@SEA",
+    "LA@SF"
+   ]
+  },
+  {
+   "start": "2026-12-13T22:20:00Z",
+   "end": "2026-12-14T01:20:00Z",
+   "minutes": 180,
+   "pulls": 19,
+   "chained": false,
+   "odds_api_credits": 334,
+   "kickoffs": [
+    "2026-12-14T01:20Z"
+   ],
+   "games": [
+    "BUF@GB"
+   ]
+  },
+  {
+   "start": "2026-12-14T22:15:00Z",
+   "end": "2026-12-15T01:15:00Z",
+   "minutes": 180,
+   "pulls": 19,
+   "chained": false,
+   "odds_api_credits": 182,
+   "kickoffs": [
+    "2026-12-15T01:15Z"
+   ],
+   "games": [
+    "PIT@JAX"
+   ]
+  }
+ ]
+}
